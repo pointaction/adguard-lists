@@ -1,7 +1,7 @@
 ! Title: Point Action Allowlist: referral
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/whitelist-referral-onlydomains.txt
-! Synced: 2026-11-28 20:28 UTC
-! Entries: 1447
+! Synced: 2026-11-29 07:51 UTC
+! Entries: 1445
 !
 @@||1-aclk.net^
 @@||1aurl.io^
@@ -1404,7 +1404,6 @@
 @@||trk.mg.aadvantageeshopping.com^
 @@||trk.musvccustom.net^
 @@||trk.nomadzdigital.com^
-@@||trk.outbizz.com^
 @@||trk.rdrclp.com^
 @@||trk.specialized.com^
 @@||trk.sveltelinks.com^
@@ -1413,7 +1412,6 @@
 @@||trk.vibebusi.com^
 @@||trk.wavezw.com^
 @@||trk.wewotrk.com^
-@@||trk.zaptk.com^
 @@||trk2.genieshopping.com^
 @@||trkn.us^
 @@||trkrcc.com^
