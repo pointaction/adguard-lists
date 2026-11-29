@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-11-28 20:36 UTC
-! Entries: 7951
+! Generated: 2026-11-29 07:58 UTC
+! Entries: 7949
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -6964,7 +6964,6 @@
 @@||trk.mg.aadvantageeshopping.com^
 @@||trk.musvccustom.net^
 @@||trk.nomadzdigital.com^
-@@||trk.outbizz.com^
 @@||trk.rdrclp.com^
 @@||trk.specialized.com^
 @@||trk.sveltelinks.com^
@@ -6973,7 +6972,6 @@
 @@||trk.vibebusi.com^
 @@||trk.wavezw.com^
 @@||trk.wewotrk.com^
-@@||trk.zaptk.com^
 @@||trk2.genieshopping.com^
 @@||trkn.us^
 @@||trkrcc.com^
