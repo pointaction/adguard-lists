@@ -1,7 +1,7 @@
 ! Title: Point Action Allowlist: referral
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/whitelist-referral-onlydomains.txt
-! Synced: 2026-11-29 07:51 UTC
-! Entries: 1445
+! Synced: 2026-11-29 20:48 UTC
+! Entries: 1428
 !
 @@||1-aclk.net^
 @@||1aurl.io^
@@ -240,17 +240,14 @@
 @@||app.tr.adjust.com^
 @@||app.us.adjust.com^
 @@||app1a.gateway.portal.outreach.io^
-@@||app1a.outreach.io^
+@@||app1b.outreach.io^
 @@||app1c.gateway.portal.outreach.io^
 @@||app1c.outreach.io^
 @@||app1e.gateway.portal.outreach.io^
-@@||app1e.outreach.io^
 @@||app1f.gateway.portal.outreach.io^
-@@||app1f.outreach.io^
 @@||app2.salesmanago.pl^
 @@||app2a.gateway.portal.outreach.io^
 @@||app2a.outreach.io^
-@@||app2b.gateway.portal.outreach.io^
 @@||app2c.gateway.portal.outreach.io^
 @@||app3.salesmanago.pl^
 @@||arttrk.com^
@@ -621,12 +618,11 @@
 @@||imh.s2.qa1.exacttarget.com^
 @@||imp.i104546.net^
 @@||imp.i114863.net^
-@@||imp.i116503.net^
 @@||imp.i182465.net^
 @@||imp.i201009.net^
-@@||imp.i215020.net^
 @@||imp.i254217.net^
 @@||imp.i255443.net^
+@@||imp.i256749.net^
 @@||imp.i263265.net^
 @@||imp.i305175.net^
 @@||imp.i310051.net^
@@ -710,7 +706,6 @@
 @@||m-7uz3v.custobar.com^
 @@||m-ax.custobar.com^
 @@||m-b2o72.custobar.com^
-@@||m-bcta6.custobar.com^
 @@||m-bzp7z.custobar.com^
 @@||m-c5a3m.custobar.com^
 @@||m-dpsxz.custobar.com^
@@ -719,6 +714,7 @@
 @@||m-gzmk5.custobar.com^
 @@||m-hbr.custobar.com^
 @@||m-hju7x.custobar.com^
+@@||m-irfsz.custobar.com^
 @@||m-itsof.custobar.com^
 @@||m-jzt.custobar.com^
 @@||m-kpz.custobar.com^
@@ -785,7 +781,6 @@
 @@||mkto-ab170094.com^
 @@||mkto-ab180024.com^
 @@||mkto-ab240112.com^
-@@||mkto-ab250051.com^
 @@||mkto-ab250055.com^
 @@||mkto-ab250115.com^
 @@||mkto-ab250167.com^
@@ -798,7 +793,6 @@
 @@||mkto-ab350122.com^
 @@||mkto-ab390033.com^
 @@||mkto-ab390037.com^
-@@||mkto-ab390108.com^
 @@||mkto-ab410098.com^
 @@||mkto-ab420198.com^
 @@||mkto-ab430045.com^
@@ -807,12 +801,9 @@
 @@||mkto-ab430186.com^
 @@||mkto-ab430187.com^
 @@||mkto-ab440026.com^
-@@||mkto-ab440036.com^
 @@||mkto-ab450015.com^
-@@||mkto-ab460165.com^
 @@||mkto-ab480166.com^
 @@||mkto-ab480200.com^
-@@||mkto-ab500098.com^
 @@||mkto-ab520004.com^
 @@||mkto-ab540143.com^
 @@||mkto-ab550041.com^
@@ -839,7 +830,6 @@
 @@||mkto-e0126.com^
 @@||mkto-e0339.com^
 @@||mkto-h0163.com^
-@@||mkto-lon020055.com^
 @@||mkto-lon020062.com^
 @@||mkto-lon020302.com^
 @@||mkto-lon020336.com^
@@ -864,7 +854,6 @@
 @@||mkto-mlm10010008.com^
 @@||mkto-mlm10030005.com^
 @@||mkto-mlm10040018.com^
-@@||mkto-mlm20020026.com^
 @@||mkto-nld1010057.com^
 @@||mkto-nld1010079.com^
 @@||mkto-nld1010097.com^
@@ -888,8 +877,6 @@
 @@||mkto-sj070214.com^
 @@||mkto-sj080251.com^
 @@||mkto-sj090132.com^
-@@||mkto-sj110048.com^
-@@||mkto-sj130114.com^
 @@||mkto-sj130243.com^
 @@||mkto-sj140007.com^
 @@||mkto-sj160016.com^
@@ -899,20 +886,18 @@
 @@||mkto-sj190094.com^
 @@||mkto-sj190104.com^
 @@||mkto-sj190160.com^
-@@||mkto-sj200095.com^
 @@||mkto-sj200201.com^
 @@||mkto-sj200227.com^
 @@||mkto-sj210057.com^
 @@||mkto-sj210111.com^
-@@||mkto-sj210146.com^
 @@||mkto-sj210170.com^
 @@||mkto-sj220121.com^
+@@||mkto-sj220192.com^
 @@||mkto-sj240021.com^
 @@||mkto-sj250171.com^
 @@||mkto-sj270078.com^
 @@||mkto-sj270080.com^
 @@||mkto-sj290040.com^
-@@||mkto-sj290197.com^
 @@||mkto-sj300023.com^
 @@||mkto-sj310061.com^
 @@||mkto-sj320080.com^
@@ -925,7 +910,6 @@
 @@||mkto-sjh0084.com^
 @@||mkto-sjh0178.com^
 @@||mkto-sji0183.com^
-@@||mkto-sjo0288.com^
 @@||mkto-test.com^
 @@||mkto-trk.cisco.com^
 @@||mktoweb.com^
@@ -1142,7 +1126,6 @@
 @@||sites.hscoscdn-ap1.net^
 @@||sites.hscoscdn-eu1.net^
 @@||sites.hscoscdn-na2.net^
-@@||sites.hscoscdn-na3.net^
 @@||sites.hscoscdn00.net^
 @@||sites.hscoscdn10.net^
 @@||sites.hscoscdn20.net^
@@ -1195,7 +1178,6 @@
 @@||suite33.emarsys.net^
 @@||suite34.emarsys.net^
 @@||suite36-cdnnet.emarsys.net^
-@@||suite36.emarsys.net^
 @@||suite37.emarsys.net^
 @@||suite38-cf.emarsys.net^
 @@||suite38.emarsys.net^
@@ -1257,6 +1239,7 @@
 @@||t.sidekickopen00-eu1.com^
 @@||t.sidekickopen05-eu1.com^
 @@||t.sidekickopen07.com^
+@@||t.sidekickopen84.com^
 @@||t.xfin.me^
 @@||t.yesware.com^
 @@||t13.intelliad.de^
@@ -1339,6 +1322,7 @@
 @@||track2.sendcloud.net^
 @@||track34102166105.effiliation.com^
 @@||track34102167160.effiliation.com^
+@@||track34102180193.effiliation.com^
 @@||track3410224983.effiliation.com^
 @@||track35190150.effiliation.com^
 @@||track35201101145.effiliation.com^
@@ -1425,7 +1409,6 @@
 @@||unilever3.demdex.net^
 @@||unileverbrazil.demdex.net^
 @@||uns.apsis.one^
-@@||url9467.comms-2.zoopla.co.uk^
 @@||us-serve.nrich.ai^
 @@||userlinx.com^
 @@||usrlnx.com^
