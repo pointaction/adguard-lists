@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-03 15:19 UTC
-! Entries: 7940
+! Generated: 2026-12-04 13:29 UTC
+! Entries: 7942
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -472,12 +472,14 @@
 @@||adservice.google.ae^
 @@||adservice.google.at^
 @@||adservice.google.ca^
+@@||adservice.google.cc^
 @@||adservice.google.ch^
 @@||adservice.google.co.id^
 @@||adservice.google.co.il^
 @@||adservice.google.co.in^
 @@||adservice.google.co.jp^
 @@||adservice.google.co.kr^
+@@||adservice.google.co.ma^
 @@||adservice.google.co.th^
 @@||adservice.google.co.uk^
 @@||adservice.google.co.za^
@@ -506,6 +508,7 @@
 @@||adservice.google.hu^
 @@||adservice.google.ie^
 @@||adservice.google.it^
+@@||adservice.google.li^
 @@||adservice.google.lt^
 @@||adservice.google.nl^
 @@||adservice.google.no^
@@ -757,6 +760,7 @@
 @@||app1.central.arubanetworks.com^
 @@||app1a.gateway.portal.outreach.io^
 @@||app1a.outreach.io^
+@@||app1b.outreach.io^
 @@||app1c.gateway.portal.outreach.io^
 @@||app1c.outreach.io^
 @@||app1e.gateway.portal.outreach.io^
@@ -771,7 +775,6 @@
 @@||app2.salesmanago.pl^
 @@||app2a.gateway.portal.outreach.io^
 @@||app2a.outreach.io^
-@@||app2b.outreach.io^
 @@||app2c.gateway.portal.outreach.io^
 @@||app2c.outreach.io^
 @@||app3.salesmanago.pl^
@@ -987,6 +990,7 @@
 @@||bam.entelpcs.cl^
 @@||banners.livepartners.com^
 @@||bap.aws.opennetworkexchange.net^
+@@||bapi-01.moengage.com^
 @@||bapi-02.moengage.com^
 @@||bapi-04.moengage.com^
 @@||baruch.az1.qualtrics.com^
@@ -1521,7 +1525,6 @@
 @@||click.mfilter.net^
 @@||click.mlsend.com^
 @@||click.myctm.canadiantire.ca^
-@@||click.mz.simba.taobao.com^
 @@||click.nvgaming.nvidia.com^
 @@||click.o.delta.com^
 @@||click.playstationemail.com^
@@ -3700,7 +3703,6 @@
 @@||imp.i104546.net^
 @@||imp.i114863.net^
 @@||imp.i116503.net^
-@@||imp.i182465.net^
 @@||imp.i201009.net^
 @@||imp.i215020.net^
 @@||imp.i254217.net^
@@ -4469,7 +4471,6 @@
 @@||mkto-ab290138.com^
 @@||mkto-ab300013.com^
 @@||mkto-ab300154.com^
-@@||mkto-ab310056.com^
 @@||mkto-ab320182.com^
 @@||mkto-ab330018.com^
 @@||mkto-ab350122.com^
@@ -4492,6 +4493,7 @@
 @@||mkto-ab530057.com^
 @@||mkto-ab540143.com^
 @@||mkto-ab550041.com^
+@@||mkto-ab550140.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
 @@||mkto-ab570128.com^
@@ -4507,9 +4509,7 @@
 @@||mkto-abc0114.com^
 @@||mkto-abc0203.com^
 @@||mkto-abj0022.com^
-@@||mkto-abm0229.com^
 @@||mkto-cs0007.com^
-@@||mkto-d0064.com^
 @@||mkto-d0071.com^
 @@||mkto-e0126.com^
 @@||mkto-e0339.com^
@@ -4571,12 +4571,14 @@
 @@||mkto-sj190094.com^
 @@||mkto-sj190104.com^
 @@||mkto-sj200201.com^
+@@||mkto-sj210057.com^
 @@||mkto-sj210111.com^
 @@||mkto-sj210146.com^
 @@||mkto-sj210170.com^
 @@||mkto-sj220121.com^
 @@||mkto-sj220192.com^
 @@||mkto-sj240021.com^
+@@||mkto-sj250062.com^
 @@||mkto-sj270078.com^
 @@||mkto-sj270080.com^
 @@||mkto-sj290040.com^
@@ -4593,6 +4595,7 @@
 @@||mkto-sjh0084.com^
 @@||mkto-sjh0178.com^
 @@||mkto-sji0183.com^
+@@||mkto-sjo0288.com^
 @@||mkto-sn020063.com^
 @@||mkto-test.com^
 @@||mkto-trk.cisco.com^
@@ -6004,7 +6007,6 @@
 @@||redirect.stripe2.prod.experiment.routing.cloudfront.aws.a2z.com^
 @@||redirect.tracify.ai^
 @@||redirect.viglink.com^
-@@||redirect251.tagcommander.com^
 @@||redirect271.tagcommander.com^
 @@||redirect28.tagcommander.com^
 @@||redirect33.tagcommander.com^
@@ -6546,6 +6548,7 @@
 @@||suite60.emarsys.net^
 @@||suite63-cf.emarsys.net^
 @@||suite63.emarsys.net^
+@@||suite67-cf.emarsys.net^
 @@||suite7-cf.emarsys.net^
 @@||suite7.emarsys.net^
 @@||suite8.emarsys.net^
@@ -6628,7 +6631,6 @@
 @@||t.ltrmnt.com^
 @@||t.mmtrkr.com^
 @@||t.neory-tm.net^
-@@||t.sidekickopen00-eu1.com^
 @@||t.sidekickopen05-eu1.com^
 @@||t.sidekickopen07-eu1.com^
 @@||t.sidekickopen07.com^
