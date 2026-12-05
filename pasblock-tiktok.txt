@@ -1,6 +1,6 @@
 ! Title: Point Action Blocklist: tiktok
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.tiktok-onlydomains.txt
-! Synced: 2026-11-28 07:54 UTC
+! Synced: 2026-12-05 07:53 UTC
 ! Entries: 547 (removed 0 allow-listed)
 !
 ||abtest-ch.snssdk.com^
@@ -141,7 +141,6 @@
 ||live-video-log16-normal-useast2a.tiktokv.eu^
 ||live-video-log16-normal-useast5.tiktokv.us^
 ||live-video-log16-normal-useastred.tiktokv.eu^
-||location-i18n.tiktok.com^
 ||location-i18n.tiktokv.com^
 ||location-ie.tiktokv.eu^
 ||location-sg.tiktokv.com^
@@ -411,6 +410,7 @@
 ||rtlog16-platform-useast5.us.tiktokv.com^
 ||rtlog16-tmp-normal-useast1a.tiktokv.com^
 ||rtlog17-normal-alisg.tiktokv.com^
+||rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||rtlog17-normal-useast1a.tiktokv.com^
 ||rtlog17-normal-useast2a.tiktokv.com^
 ||rtlog17-normal.tiktokv.com^
