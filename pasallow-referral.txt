@@ -1,7 +1,7 @@
 ! Title: Point Action Allowlist: referral
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/whitelist-referral-onlydomains.txt
-! Synced: 2026-12-04 13:28 UTC
-! Entries: 1437
+! Synced: 2026-12-05 08:16 UTC
+! Entries: 1436
 !
 @@||1-aclk.net^
 @@||1aurl.io^
@@ -1388,7 +1388,6 @@
 @@||trk.bc.footlocker.com^
 @@||trk.bc.footlocker.de^
 @@||trk.clptrk.com^
-@@||trk.concthub.com^
 @@||trk.ecomm.lenovo.com^
 @@||trk.effiflw.com^
 @@||trk.esn.com^
