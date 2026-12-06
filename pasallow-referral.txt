@@ -1,6 +1,6 @@
 ! Title: Point Action Allowlist: referral
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/whitelist-referral-onlydomains.txt
-! Synced: 2026-12-05 20:48 UTC
+! Synced: 2026-12-06 08:00 UTC
 ! Entries: 1434
 !
 @@||1-aclk.net^
@@ -182,6 +182,7 @@
 @@||af.moshimo.com^
 @@||aff44.com^
 @@||affiliate.api.rakuten.com.tw^
+@@||affiliate.logitravel.com^
 @@||affiliate44.com^
 @@||affiliatefuture.com^
 @@||affilired.com^
@@ -1389,7 +1390,6 @@
 @@||trk.ecomm.lenovo.com^
 @@||trk.effiflw.com^
 @@||trk.esn.com^
-@@||trk.flexitrck.com^
 @@||trk.genieshopping.com^
 @@||trk.innodsk.com^
 @@||trk.mg.aadvantageeshopping.com^
