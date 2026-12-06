@@ -1,7 +1,7 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-05 08:29 UTC
+! Generated: 2026-12-06 08:14 UTC
 ! Entries: 7939
 !
 ! Combined from:
@@ -540,6 +540,7 @@
 @@||afasic.org.uk^
 @@||aff44.com^
 @@||affiliate.api.rakuten.com.tw^
+@@||affiliate.logitravel.com^
 @@||affiliate44.com^
 @@||affiliatefuture.com^
 @@||affilired.com^
@@ -6950,7 +6951,6 @@
 @@||trk.ecomm.lenovo.com^
 @@||trk.effiflw.com^
 @@||trk.esn.com^
-@@||trk.flexitrck.com^
 @@||trk.genieshopping.com^
 @@||trk.innodsk.com^
 @@||trk.mg.aadvantageeshopping.com^
