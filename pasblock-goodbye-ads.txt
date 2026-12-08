@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: goodbye-ads
 ! Source: https://cdn.jsdelivr.net/gh/jerryn70/GoodbyeAds@master/Formats/GoodbyeAds-AdBlock-Filter.txt
-! Synced: 2026-12-06 20:35 UTC
-! Entries: 277466 (removed 277 allow-listed)
+! Synced: 2026-12-08 02:06 UTC
+! Entries: 277470 (removed 273 allow-listed)
 !
 ||0--skitch--0.tt.omtrdc.net^
 ||0-0-0-birkart-clws-ifs-globalmn.net.daraz.com^
@@ -49901,6 +49901,7 @@
 ||adservice.google.co.cr^
 ||adservice.google.co.ke^
 ||adservice.google.co.ls^
+||adservice.google.co.ma^
 ||adservice.google.co.mz^
 ||adservice.google.co.nz^
 ||adservice.google.co.tz^
@@ -49953,6 +49954,7 @@
 ||adservice.google.com.sl^
 ||adservice.google.com.sv^
 ||adservice.google.com.tj^
+||adservice.google.com.ua^
 ||adservice.google.com.uy^
 ||adservice.google.com.vc^
 ||adservice.google.cv^
@@ -49967,6 +49969,7 @@
 ||adservice.google.gl^
 ||adservice.google.gm^
 ||adservice.google.gp^
+||adservice.google.gr^
 ||adservice.google.gy^
 ||adservice.google.hn^
 ||adservice.google.ht^
@@ -49979,6 +49982,7 @@
 ||adservice.google.ki^
 ||adservice.google.kz^
 ||adservice.google.la^
+||adservice.google.li^
 ||adservice.google.lk^
 ||adservice.google.lu^
 ||adservice.google.lv^
