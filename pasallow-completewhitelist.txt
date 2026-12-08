@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-07 08:59 UTC
-! Entries: 7853
+! Generated: 2026-12-08 02:37 UTC
+! Entries: 7851
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -493,6 +493,7 @@
 @@||adservice.google.com.pk^
 @@||adservice.google.com.tr^
 @@||adservice.google.com.tw^
+@@||adservice.google.com.ua^
 @@||adservice.google.com.vn^
 @@||adservice.google.cz^
 @@||adservice.google.de^
@@ -500,6 +501,7 @@
 @@||adservice.google.es^
 @@||adservice.google.fi^
 @@||adservice.google.fr^
+@@||adservice.google.gr^
 @@||adservice.google.hr^
 @@||adservice.google.hu^
 @@||adservice.google.ie^
@@ -2837,7 +2839,6 @@
 @@||em.std^
 @@||ema.eset.com^
 @@||email-link.adtidy.info^
-@@||email-link.adtidy.org^
 @@||email-tracking.infobip.com^
 @@||email.getalby.com^
 @@||email.gruv.com^
@@ -4442,12 +4443,10 @@
 @@||mkto-ab390037.com^
 @@||mkto-ab390108.com^
 @@||mkto-ab410098.com^
-@@||mkto-ab420198.com^
 @@||mkto-ab430076.com^
 @@||mkto-ab430186.com^
 @@||mkto-ab430187.com^
 @@||mkto-ab440036.com^
-@@||mkto-ab450015.com^
 @@||mkto-ab460165.com^
 @@||mkto-ab480200.com^
 @@||mkto-ab500098.com^
@@ -4467,7 +4466,6 @@
 @@||mkto-cs0007.com^
 @@||mkto-d0071.com^
 @@||mkto-h0163.com^
-@@||mkto-lon020062.com^
 @@||mkto-lon020336.com^
 @@||mkto-lon030249.com^
 @@||mkto-lon030291.com^
@@ -4493,7 +4491,6 @@
 @@||mkto-nld1020221.com^
 @@||mkto-nld1030007.com^
 @@||mkto-nld1050103.com^
-@@||mkto-nld1050162.com^
 @@||mkto-sj010104.com^
 @@||mkto-sj010128.com^
 @@||mkto-sj010203.com^
@@ -6025,6 +6022,7 @@
 @@||revol.us^
 @@||rewardtk.com^
 @@||rhel.pool.ntp.org^
+@@||ri-cdn.exponea.com^
 @@||rides.sng.link^
 @@||rightsofwomen.org.uk^
 @@||rinawireless.com^
@@ -6427,8 +6425,9 @@
 @@||suite11.emarsys.net^
 @@||suite12.emarsys.net^
 @@||suite14.emarsys.net^
+@@||suite15.emarsys.net^
 @@||suite16.emarsys.net^
-@@||suite17.emarsys.net^
+@@||suite20.emarsys.net^
 @@||suite22-cf.emarsys.net^
 @@||suite22.emarsys.net^
 @@||suite24.emarsys.net^
@@ -6451,7 +6450,6 @@
 @@||suite41.emarsys.net^
 @@||suite43.emarsys.net^
 @@||suite45-cf.emarsys.net^
-@@||suite45.emarsys.net^
 @@||suite46.emarsys.net^
 @@||suite48.emarsys.net^
 @@||suite5.emarsys.net^
