@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: haGeZi-pro++
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt
-! Synced: 2026-12-08 23:35 UTC
-! Entries: 245894 (removed 115 allow-listed)
+! Synced: 2026-12-09 11:31 UTC
+! Entries: 245896 (removed 113 allow-listed)
 !
 ||0--0-0-0apache-metric-ejemplo.supertms.com^
 ||0--4.com^
@@ -19339,6 +19339,7 @@
 ||adservice.google.al^
 ||adservice.google.am^
 ||adservice.google.as^
+||adservice.google.at^
 ||adservice.google.az^
 ||adservice.google.ba^
 ||adservice.google.be^
@@ -19354,6 +19355,7 @@
 ||adservice.google.cd^
 ||adservice.google.cf^
 ||adservice.google.cg^
+||adservice.google.ch^
 ||adservice.google.ci^
 ||adservice.google.cl^
 ||adservice.google.cm^
