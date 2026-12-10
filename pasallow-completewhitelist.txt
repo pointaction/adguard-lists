@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-08 23:48 UTC
-! Entries: 7843
+! Generated: 2026-12-10 03:42 UTC
+! Entries: 7847
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -470,6 +470,7 @@
 @@||adsbexchange.com^
 @@||adscendmedia.com^
 @@||adservice.google.ae^
+@@||adservice.google.at^
 @@||adservice.google.ca^
 @@||adservice.google.co.id^
 @@||adservice.google.co.il^
@@ -497,7 +498,6 @@
 @@||adservice.google.de^
 @@||adservice.google.dk^
 @@||adservice.google.es^
-@@||adservice.google.fi^
 @@||adservice.google.fr^
 @@||adservice.google.gr^
 @@||adservice.google.hr^
@@ -508,7 +508,6 @@
 @@||adservice.google.nl^
 @@||adservice.google.no^
 @@||adservice.google.pl^
-@@||adservice.google.ro^
 @@||adservice.google.rs^
 @@||adservice.google.ru^
 @@||adservice.google.se^
@@ -644,7 +643,6 @@
 @@||amt.aland.fi^
 @@||amtrakconnect.com^
 @@||amtrakwifi.com^
-@@||amway-cdn.exponea.com^
 @@||amzn.eu^
 @@||amzn.to^
 @@||ana-inflight-wifi.com^
@@ -770,7 +768,6 @@
 @@||app2.salesmanago.pl^
 @@||app2a.gateway.portal.outreach.io^
 @@||app2a.outreach.io^
-@@||app2c.gateway.portal.outreach.io^
 @@||app2c.outreach.io^
 @@||app3.salesmanago.pl^
 @@||appattest.apple.com^
@@ -1575,7 +1572,6 @@
 @@||cloud.imedia.ie^
 @@||cloudflarechallenge.com^
 @@||cloudfront.cdn.snapcraftcontent.com^
-@@||cloudmail15.netcore.co.in^
 @@||cloudmail17.netcore.co.in^
 @@||cloudmail18.netcore.co.in^
 @@||cloudmail19.netcore.co.in^
@@ -2846,7 +2842,6 @@
 @@||email.getalby.com^
 @@||email.gruv.com^
 @@||email.marketing.strikingly.com^
-@@||email.microsoft.com^
 @@||email.microsoftonline.com^
 @@||email.office.com^
 @@||email.plex.tv^
@@ -4174,11 +4169,13 @@
 @@||m-6pyms.custobar.com^
 @@||m-7uz3v.custobar.com^
 @@||m-ax.custobar.com^
+@@||m-b2o72.custobar.com^
 @@||m-bcta6.custobar.com^
 @@||m-bzp7z.custobar.com^
 @@||m-c5a3m.custobar.com^
 @@||m-fi32s.custobar.com^
 @@||m-gs5w6.custobar.com^
+@@||m-gzmk5.custobar.com^
 @@||m-hbr.custobar.com^
 @@||m-hju7x.custobar.com^
 @@||m-jzt.custobar.com^
@@ -4186,7 +4183,6 @@
 @@||m-l2cgv.custobar.com^
 @@||m-lka.custobar.com^
 @@||m-mmasd.custobar.com^
-@@||m-nxt.custobar.com^
 @@||m-oszhr.custobar.com^
 @@||m-s6iau.custobar.com^
 @@||m-sdcm5.custobar.com^
@@ -4194,8 +4190,8 @@
 @@||m-she3s.custobar.com^
 @@||m-so.custobar.com^
 @@||m-stz.custobar.com^
-@@||m-swt.custobar.com^
 @@||m-szy.custobar.com^
+@@||m-tfe.custobar.com^
 @@||m-tmsif.custobar.com^
 @@||m-tp3tv.custobar.com^
 @@||m-zwhsc.custobar.com^
@@ -4418,25 +4414,23 @@
 @@||mkto-ab010150.com^
 @@||mkto-ab010164.com^
 @@||mkto-ab020242.com^
+@@||mkto-ab040081.com^
 @@||mkto-ab060134.com^
 @@||mkto-ab060144.com^
 @@||mkto-ab080055.com^
 @@||mkto-ab090179.com^
 @@||mkto-ab100192.com^
 @@||mkto-ab120041.com^
-@@||mkto-ab130037.com^
+@@||mkto-ab130147.com^
 @@||mkto-ab130188.com^
 @@||mkto-ab150073.com^
 @@||mkto-ab170094.com^
 @@||mkto-ab180024.com^
-@@||mkto-ab250051.com^
 @@||mkto-ab250115.com^
 @@||mkto-ab250167.com^
 @@||mkto-ab300154.com^
-@@||mkto-ab350122.com^
 @@||mkto-ab390033.com^
 @@||mkto-ab390037.com^
-@@||mkto-ab390108.com^
 @@||mkto-ab410098.com^
 @@||mkto-ab420198.com^
 @@||mkto-ab430076.com^
@@ -4444,12 +4438,9 @@
 @@||mkto-ab430187.com^
 @@||mkto-ab440026.com^
 @@||mkto-ab440036.com^
+@@||mkto-ab450015.com^
 @@||mkto-ab460165.com^
 @@||mkto-ab480200.com^
-@@||mkto-ab500098.com^
-@@||mkto-ab530057.com^
-@@||mkto-ab540143.com^
-@@||mkto-ab550041.com^
 @@||mkto-ab550140.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
@@ -4464,8 +4455,8 @@
 @@||mkto-abj0022.com^
 @@||mkto-cs0007.com^
 @@||mkto-d0071.com^
-@@||mkto-h0163.com^
 @@||mkto-lon020062.com^
+@@||mkto-lon020336.com^
 @@||mkto-lon030249.com^
 @@||mkto-lon030291.com^
 @@||mkto-lon040102.com^
@@ -4473,14 +4464,12 @@
 @@||mkto-lon060131.com^
 @@||mkto-lon070075.com^
 @@||mkto-lon080059.com^
-@@||mkto-lon090040.com^
 @@||mkto-lon090058.com^
 @@||mkto-lon100167.com^
 @@||mkto-mlm10010008.com^
 @@||mkto-mlm10030005.com^
 @@||mkto-mlm10040018.com^
 @@||mkto-nld1010057.com^
-@@||mkto-nld1010159.com^
 @@||mkto-nld1020025.com^
 @@||mkto-nld1020084.com^
 @@||mkto-nld1020138.com^
@@ -4496,17 +4485,14 @@
 @@||mkto-sj070214.com^
 @@||mkto-sj080251.com^
 @@||mkto-sj090132.com^
-@@||mkto-sj110048.com^
 @@||mkto-sj130243.com^
 @@||mkto-sj140007.com^
-@@||mkto-sj160016.com^
-@@||mkto-sj160226.com^
 @@||mkto-sj170174.com^
 @@||mkto-sj180011.com^
 @@||mkto-sj190094.com^
 @@||mkto-sj200201.com^
 @@||mkto-sj210057.com^
-@@||mkto-sj210146.com^
+@@||mkto-sj210111.com^
 @@||mkto-sj210170.com^
 @@||mkto-sj220121.com^
 @@||mkto-sj240021.com^
@@ -4514,10 +4500,11 @@
 @@||mkto-sj290040.com^
 @@||mkto-sj290167.com^
 @@||mkto-sj310061.com^
+@@||mkto-sj320080.com^
+@@||mkto-sj330006.com^
 @@||mkto-sj360142.com^
-@@||mkto-sj380103.com^
 @@||mkto-sj400023.com^
-@@||mkto-sjg0030.com^
+@@||mkto-sjh0178.com^
 @@||mkto-sji0183.com^
 @@||mkto-sjo0288.com^
 @@||mkto-sn020063.com^
@@ -5923,6 +5910,7 @@
 @@||redcross.ru^
 @@||redir.wargaming.net^
 @@||redirect.appmetrica.yandex.com^
+@@||redirect.appmetrica.yandex.ru^
 @@||redirect.archlinux.org^
 @@||redirect.at^
 @@||redirect.prod.experiment.routing.cloudfront.aws.a2z.com^
@@ -6039,7 +6027,6 @@
 @@||rozetka-cdn.exponea.com^
 @@||rpm.librewolf.net^
 @@||rpmfusion.org^
-@@||rqkmqleab.cc.rs6.net^
 @@||rsc.att.com^
 @@||rsc.wayport.net^
 @@||rsp.sysmocom.de^
@@ -6255,6 +6242,7 @@
 @@||sites.hscoscdn-ap1.net^
 @@||sites.hscoscdn-eu1.net^
 @@||sites.hscoscdn-na2.net^
+@@||sites.hscoscdn-na3.net^
 @@||sites.hscoscdn00.net^
 @@||sites.hscoscdn10.net^
 @@||sites.hscoscdn20.net^
@@ -6324,6 +6312,24 @@
 @@||spinbox.telia.se^
 @@||spinboxmms.telia.se^
 @@||spmode.ne.jp^
+@@||sponsored-ads.amazon.ae^
+@@||sponsored-ads.amazon.ca^
+@@||sponsored-ads.amazon.co.jp^
+@@||sponsored-ads.amazon.co.uk^
+@@||sponsored-ads.amazon.co.za^
+@@||sponsored-ads.amazon.com^
+@@||sponsored-ads.amazon.com.au^
+@@||sponsored-ads.amazon.com.br^
+@@||sponsored-ads.amazon.com.mx^
+@@||sponsored-ads.amazon.com.tr^
+@@||sponsored-ads.amazon.de^
+@@||sponsored-ads.amazon.eg^
+@@||sponsored-ads.amazon.es^
+@@||sponsored-ads.amazon.fr^
+@@||sponsored-ads.amazon.in^
+@@||sponsored-ads.amazon.it^
+@@||sponsored-ads.amazon.sa^
+@@||sponsored-ads.amazon.sg^
 @@||sponsoredaccess.viasat.com^
 @@||sportscenter-cfa-api-cdn.espn.com^
 @@||sportscenter.fan.api.espn.com^
@@ -6412,26 +6418,25 @@
 @@||suicideprevention.ca^
 @@||suicidepreventionlifeline.org^
 @@||suite1-cf.emarsys.net^
-@@||suite1.emarsys.net^
 @@||suite10.emarsys.net^
 @@||suite11.emarsys.net^
 @@||suite12.emarsys.net^
 @@||suite14.emarsys.net^
 @@||suite15.emarsys.net^
 @@||suite16.emarsys.net^
+@@||suite17.emarsys.net^
 @@||suite20.emarsys.net^
 @@||suite22-cf.emarsys.net^
 @@||suite22.emarsys.net^
 @@||suite24.emarsys.net^
 @@||suite25.emarsys.net^
-@@||suite26.emarsys.net^
 @@||suite27.emarsys.net^
 @@||suite29.emarsys.net^
-@@||suite3-cf.emarsys.net^
+@@||suite3.emarsys.net^
+@@||suite30-cdnnet.emarsys.net^
 @@||suite30-cf.emarsys.net^
 @@||suite30.emarsys.net^
 @@||suite31-cf.emarsys.net^
-@@||suite33-cf.emarsys.net^
 @@||suite33.emarsys.net^
 @@||suite34.emarsys.net^
 @@||suite36-cdnnet.emarsys.net^
@@ -6441,12 +6446,12 @@
 @@||suite40.emarsys.net^
 @@||suite41.emarsys.net^
 @@||suite45-cf.emarsys.net^
+@@||suite45.emarsys.net^
 @@||suite46.emarsys.net^
 @@||suite48.emarsys.net^
 @@||suite5.emarsys.net^
 @@||suite50.emarsys.net^
 @@||suite51.emarsys.net^
-@@||suite52-cf.emarsys.net^
 @@||suite52.emarsys.net^
 @@||suite54-cf.emarsys.net^
 @@||suite54.emarsys.net^
@@ -6789,7 +6794,6 @@
 @@||track2.sendcloud.net^
 @@||track34102166105.effiliation.com^
 @@||track34102167160.effiliation.com^
-@@||track35190150.effiliation.com^
 @@||track35201101145.effiliation.com^
 @@||trackcmp.net^
 @@||trackeame.com^
