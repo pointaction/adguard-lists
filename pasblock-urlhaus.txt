@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: urlhaus
 ! Source: https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh.txt
-! Synced: 2026-12-09 11:31 UTC
-! Entries: 2474 (removed 0 allow-listed)
+! Synced: 2026-12-10 03:10 UTC
+! Entries: 2503 (removed 0 allow-listed)
 !
 ||0.232.205.92.host.secureserver.net^
 ||035bc-ff4b-4cab-bca6-2b633b15def0.gorsefield.cc^
@@ -11,14 +11,16 @@
 ||10.185.202.64.host.secureserver.net^
 ||10xmac.com^
 ||11111111111111111111111111111111.solosquad.cfd^
+||114514shit.top^
+||120fps.pages.dev^
 ||123.ywxww.net^
 ||132.red-81-42-249.staticip.rima-tde.net^
-||14-0-204-188.static.pccw-hkt.com^
 ||150.co.il^
 ||156.233.235.86.nip.io^
 ||1628394.xyz^
 ||167-148-195-171.sslip.io^
 ||1717.1000uc.com^
+||178.248.3.202.ll.sta.mana.pf^
 ||179.248.3.202.ll.sta.mana.pf^
 ||18tllktok.xyz^
 ||195.178.110.200.sslip.io^
@@ -63,6 +65,8 @@
 ||6af3227a926b60443dfa4412.imgix.net^
 ||6sim.vip^
 ||6tu2zzl7q5wtdm6icmutlb6ifr7zz3z2svxvieaz7u4pqxrbblc7ltid.onion^
+||70.179.169.192.host.secureserver.net^
+||77-239-124-172.sslip.io^
 ||77-239-124-175.sslip.io^
 ||80a6jnaz.basickantoor1.nl^
 ||87130921-60-20220830152356.webstarterz.com^
@@ -82,12 +86,12 @@
 ||abangpoteh.com^
 ||abc.highpnk.life^
 ||abgabenportal.de^
-||abilityindisabilityindia.org^
 ||abudhabiwinch.com^
 ||acc.jiangsujiaxue.com^
 ||acc.munber.life^
 ||accessdocu.b-cdn.net^
 ||acd.munber.life^
+||acelandscapingllc.screenconnect.com^
 ||aceovercomers.screenconnect.com^
 ||acms.saleseos.com^
 ||acrobat.proposal.name.ng^
@@ -111,7 +115,6 @@
 ||admin.lolme.xyz^
 ||adnanrahim.co^
 ||adobe.glemustfall.com^
-||adopdf.shop^
 ||adpayworks.b-cdn.net^
 ||adscheckvetoke.com^
 ||adv.dailytechinsight.com^
@@ -124,6 +127,7 @@
 ||ahsniper.com^
 ||ahsniper.org^
 ||aidlifempowerment.com^
+||aiinvaders.art^
 ||aiqana.com^
 ||airbit.online^
 ||airwayhost.com^
@@ -132,7 +136,6 @@
 ||aksiyononline.best^
 ||akyaisounds.com^
 ||alarmline.com.br^
-||alaseeldates.com^
 ||alccounseling.screenconnect.com^
 ||alineeleuterio.com.br^
 ||allegro.wicreset.pl^
@@ -162,12 +165,12 @@
 ||api-relay.cc^
 ||api-runelite.net^
 ||api-willserver.phonkstyle-workers.workers.dev^
+||api.9hits.com^
 ||api.darkside.cy^
 ||api.jsonbin.io^
 ||api.jsonstorage.net^
 ||api.recapcha.fun^
 ||api.stellarcedar.live^
-||api.vexxuhq.site^
 ||api.wipmania.net^
 ||api.xyz-code.biz^
 ||app-artifacts-1305923417.cos.ap-guangzhou.myqcloud.com^
@@ -206,7 +209,6 @@
 ||audicontadores.com^
 ||audtfnaurth.com.es^
 ||auntieschaikhana.co.uk^
-||auravibes04ko.shop^
 ||aurora-cooked.netlify.app^
 ||authguild.net^
 ||authshipup.net^
@@ -264,6 +266,7 @@
 ||best.obs.cn-sz1.ctyun.cn^
 ||best10cdn.blob.core.windows.net^
 ||beta80.gerhodd.com^
+||betterdisplay.dev^
 ||beyondpilot.com^
 ||bhenchod.rabinda-sarobar.online^
 ||bikm1.hypstock.info^
@@ -307,11 +310,13 @@
 ||bold-surf-424f.abdullahscofield34.workers.dev^
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
+||bookchins.com^
 ||boost-19.com^
 ||boost-90.com^
 ||boost56.gerhodd.com^
 ||boowellness.screenconnect.com^
 ||boramar.es^
+||bot.devnguvcl.dev^
 ||bot.lithium.zone^
 ||botcheck-cf.top^
 ||box.gerhodd.com^
@@ -361,6 +366,7 @@
 ||cambodiatouristservice.com^
 ||camelliabroch.net^
 ||campus-engine-neural-chorus.trycloudflare.com^
+||caneservicecompany.com^
 ||capricecapitalpartners.com^
 ||capturaya.pages.dev^
 ||cargo-passion.com^
@@ -390,6 +396,7 @@
 ||cdn-4f.hypstock.info^
 ||cdn-cca1b8e4.autoant.net^
 ||cdn.876553.xyz^
+||cdn.file6.goodid.com^
 ||cdn.gomlab.com^
 ||cdn.hypstock.info^
 ||cdn.monther.life^
@@ -430,7 +437,6 @@
 ||chhp.ekkere.icu^
 ||chibomaydan.devs.surf^
 ||chilymove.net^
-||chiptune.com^
 ||chp.ekkere.icu^
 ||chrome.browserdownloads.ru^
 ||chrome.windows-browser.net^
@@ -480,6 +486,7 @@
 ||config-test.online^
 ||configprovider.short.gy^
 ||contididit.conti.pk^
+||continentalgroup.net.in^
 ||controliumbt.com^
 ||coolairesgroup.com^
 ||coolcams.duckdns.org^
@@ -592,7 +599,6 @@
 ||divinex.to^
 ||dklak.cam^
 ||dl.1003b.56a.com^
-||dl.2345.com^
 ||dl.atlas101.us.kg^
 ||dl.bloodfoga.xyz^
 ||dl.downloadonly.me^
@@ -652,7 +658,6 @@
 ||doualas.club^
 ||down.fwqlt.com^
 ||down.pcclear.com^
-||down.qqfarmer.com.cn^
 ||down.ruanmei.com^
 ||down.stellarcedar.live^
 ||down10d.zol.com.cn^
@@ -672,7 +677,6 @@
 ||download.kbcard.com^
 ||download.pdf00.cn^
 ||download.pdf00.com^
-||download.pocketbitcoindesktop.com^
 ||download.tg1101.com^
 ||download.vertex-software.digital^
 ||download.youlovemybiba.com^
@@ -696,7 +700,6 @@
 ||dttjjkkllzbvesjzndtp.vercel.app^
 ||dubapkg.cmcmcdn.com^
 ||duelvalenza.it^
-||dugovicova.sk^
 ||dulivo.vu^
 ||dulkir-mod.com^
 ||dulkirmod.st^
@@ -710,6 +713,7 @@
 ||dxa.multidex.life^
 ||dxa.rewan.live^
 ||dxb.rewan.live^
+||dxsignlet.com^
 ||dxx.fixlow.shop^
 ||dxx.kipifs.icu^
 ||dxx11o.fixlow.shop^
@@ -724,6 +728,7 @@
 ||dxxpc.lowbrg.help^
 ||dxxs.fixlow.shop^
 ||dyhuiying.com^
+||e2b4u-app.pages.dev^
 ||e76d78a-ab4760-db52-652cd4fy-u43jda.tidepull.cc^
 ||earthquake-retention-formed-gets.trycloudflare.com^
 ||easy-chat-168.oss-cn-hongkong.aliyuncs.com^
@@ -740,7 +745,6 @@
 ||ela-bo.com^
 ||elderly-turquoise-hare.myfilebase.com^
 ||electri.billregulator.com^
-||elektro-kuros.si^
 ||elev.mcgrorys.top^
 ||elisans.novayonetim.com^
 ||elitecheatsx.live^
@@ -831,7 +835,6 @@
 ||file.blackint3.com^
 ||file.celciuscreditor.com^
 ||file.uhsea.com^
-||fileget.plumbco.co.nz^
 ||filegoat.s3.de.io.cloud.ovh.net^
 ||filerit.com^
 ||files.54daysaverage.qzz.io^
@@ -878,6 +881,7 @@
 ||forspeed.onlinedown.net^
 ||fotoschop.cl^
 ||foundrysourcings.co.uk^
+||foxxdentalpbx.mtechli.com^
 ||fr.mcgrorys.top^
 ||frabjous-truffle-3505f4.netlify.app^
 ||frame-kite.com^
@@ -915,6 +919,7 @@
 ||gaode11223.oss-ap-southeast-7.aliyuncs.com^
 ||gapi.amplebatch.in.net^
 ||garden-82.com^
+||gatekeepercore.pro^
 ||gatlex.com^
 ||gboutros.howto.rocks^
 ||geaix.com^
@@ -967,6 +972,7 @@
 ||gibddru.vercel.app^
 ||gitapp.best^
 ||gitapp.click^
+||gitapp.shop^
 ||gitrm.cfd^
 ||gitrm.sbs^
 ||gitscore.cc^
@@ -989,7 +995,6 @@
 ||gooddowning.com^
 ||goodlandfp.com^
 ||gorsegazette.co^
-||goto.stnts.com^
 ||goxlr.live^
 ||goxlr.store^
 ||goxlr.studio^
@@ -1014,7 +1019,6 @@
 ||hacks.librehub.click^
 ||hadescheats.cc^
 ||hagosuro.lc^
-||haiwangapps.com^
 ||haiwnagsapp.com^
 ||halkiaslaw.screenconnect.com^
 ||hamilix.com^
@@ -1058,10 +1062,12 @@
 ||hollingsworth-kelley.com^
 ||hollingsworthkelley.com^
 ||holodeo.net^
+||holymodos.top^
 ||hop.rzdio.icu^
 ||hopiumsosaiem.pages.dev^
 ||horion-static.pages.dev^
 ||horizonlauncher.net^
+||horno-rafelet.es^
 ||horrornightsmp.com^
 ||hospital-prod-bucket.s3.amazonaws.com^
 ||hospital-prod-bucket.s3.ap-southeast-1.amazonaws.com^
@@ -1084,6 +1090,7 @@
 ||hpp.duxlip.icu^
 ||hrgewrws.cc^
 ||hskstrading.com^
+||htdentshop.com^
 ||hub.gerhodd.com^
 ||humaneanimalpartner.screenconnect.com^
 ||hya.codedevfuture.buzz^
@@ -1093,6 +1100,7 @@
 ||hzwbl.com^
 ||hzxcaq-github-io.pages.dev^
 ||i-ticket-az.site^
+||i.niom99.top^
 ||ibidasjohnnraplc.com^
 ||icecheats.space^
 ||icoffeecloud.com^
@@ -1123,6 +1131,7 @@
 ||incypreaw.pages.dev^
 ||infinitevote.com^
 ||injurylawsocal.com^
+||intelli-sys.co.zw^
 ||intelligradeeducation.vicentecisnerospub.com^
 ||internetlouisiana.com^
 ||internetmissouri.com^
@@ -1145,10 +1154,8 @@
 ||j-0-09g-9bh-h-ggf-1324992141.cos.ap-bangkok.myqcloud.com^
 ||j7tracker.gb.net^
 ||jagexlauncher.net^
-||japantripninja.com^
 ||java.omsules.life^
 ||javb.omsules.life^
-||jawaratekno.com^
 ||jcsncorp.screenconnect.com^
 ||jd-forever.com^
 ||jdaram.com^
@@ -1186,6 +1193,7 @@
 ||keitarosofts.com^
 ||kekman.space^
 ||kernelapi.cfd^
+||kernelops.pro^
 ||kernelscv.cfd^
 ||kg8wvmar.stevenheyman.com^
 ||khavar.com^
@@ -1206,6 +1214,7 @@
 ||kkam.download^
 ||kkkx.b-cdn.net^
 ||kmeslo.com^
+||kmfmuvccspkiqucbiszb.supabase.co^
 ||kn.devmicro7.workers.dev^
 ||kommunal-vergabe.de^
 ||kong07.s3.us-east-1.amazonaws.com^
@@ -1220,6 +1229,7 @@
 ||kral.shaderzone.org^
 ||krause-fahrzeuge.de^
 ||kreuz-halbmeil.de^
+||krolkon.xyz^
 ||kronemedia.de^
 ||krypton-client.lol^
 ||kryptonclient-cracked.com^
@@ -1278,7 +1288,6 @@
 ||link.gerhodd.com^
 ||linuxutil5.pages.dev^
 ||lists-pro-galaxy-bigger.trycloudflare.com^
-||lively-fog-af49.pablosoftwareplus.workers.dev^
 ||livinginpurpose.co.za^
 ||load-reservationerror8247.com^
 ||loader2-4.github.io^
@@ -1286,7 +1295,9 @@
 ||local-update.com^
 ||localfiles.live^
 ||locservice.short.gy^
+||lol.businesstour.net^
 ||lomejordesalamanca.es^
+||londonairportstransfer.co.uk^
 ||longshotrecomp.com^
 ||lorelion.cloud^
 ||loveher.dpdns.org^
@@ -1346,6 +1357,7 @@
 ||mebel-leningradka.ru^
 ||medises.co.kr^
 ||meeeinvite.info^
+||mellitness.org^
 ||melonandworld.top^
 ||merra.grihemiaziarirubiav.com^
 ||mersped.mycpanel.rs^
@@ -1378,6 +1390,7 @@
 ||minnarasanen.com^
 ||minpop.com^
 ||mipagina.cl^
+||miriamgualda.com.br^
 ||mirror.phantomstealer.st^
 ||misamasupply.com^
 ||misleading-lime-termite.myfilebase.com^
@@ -1428,6 +1441,7 @@
 ||mysura.it^
 ||myvcart.com^
 ||n.uguu.se^
+||n.vs108.com^
 ||namaacont.com^
 ||namuvpn.com^
 ||naomiwellness.screenconnect.com^
@@ -1496,6 +1510,7 @@
 ||nsgggg.com^
 ||nurse-trader.conohawing.com^
 ||nze.work.gd^
+||nzembassygovt.net^
 ||nzf.pages.dev^
 ||obearo.com^
 ||oblivion.best^
@@ -1523,6 +1538,7 @@
 ||oldisgoldgameis.com^
 ||omnet.cfd^
 ||omnet.sbs^
+||omnirbx.cc^
 ||omskin.org^
 ||on.fixlow.shop^
 ||on.mcgrorys.top^
@@ -1530,6 +1546,7 @@
 ||onimle.com^
 ||onlocity.com^
 ||onlyfiles.com^
+||onmobile.co.za^
 ||oobinson.lol^
 ||oomnk.duckdns.org^
 ||ooppxz.tos-cn-beijing.volces.com^
@@ -1585,6 +1602,7 @@
 ||pebbleanthem.shop^
 ||pentest-pages.six-two.dev^
 ||peppermintpylon.net^
+||pesolan.top^
 ||peterson-legislation-civilization-assistance.trycloudflare.com^
 ||petshoweraclimacao.com.br^
 ||pevrix.com^
@@ -1663,7 +1681,6 @@
 ||proalamir.dz^
 ||probnx.com^
 ||procuratio.nu^
-||productoslili.cl^
 ||profileone.jo3.org^
 ||profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev^
 ||programandojuntos.us.tempcloudsite.com^
@@ -1684,6 +1701,7 @@
 ||pub-16981d679a944b08a8bdb8d808cba6ee.r2.dev^
 ||pub-1900be17f2994b5580d602f23eb7fb93.r2.dev^
 ||pub-1c4ef2a315ec4b89b9dfad9472afee69.r2.dev^
+||pub-2e613f2ee26041bdb956545641da8931.r2.dev^
 ||pub-309aaffb1a3643d58aaa9c444941fef3.r2.dev^
 ||pub-317896bf048146a9ba060b0b43641808.r2.dev^
 ||pub-364c6b3011ca492cab2354176cfaf3f0.r2.dev^
@@ -1702,9 +1720,7 @@
 ||pub-6a90252f6d70443d960d6ac029dbd446.r2.dev^
 ||pub-720ec92112d749e2a923776fab99461d.r2.dev^
 ||pub-72295f71e45d431995028c79cf261dae.r2.dev^
-||pub-7390aebc53504408b09c0dc5390d6cc4.r2.dev^
 ||pub-7e21bf5022574a289ca67b5509e84015.r2.dev^
-||pub-82f13abd468442119ddfb068e9f5ad33.r2.dev^
 ||pub-86c95a2c899a422ebe1c96f17984252f.r2.dev^
 ||pub-8c944cde37db4a589e86137d049091b0.r2.dev^
 ||pub-8cd123cf29f247f8bf6c3b4507e3a5fb.r2.dev^
@@ -1745,7 +1761,6 @@
 ||pumpadmin.fun^
 ||puntacanacatamaransparty.com^
 ||purelypulse.media^
-||purgecdn.pro^
 ||purple-fire-dc7e.pentagon-e8b.workers.dev^
 ||purxiy.org^
 ||purxiyclient.org^
@@ -1773,8 +1788,10 @@
 ||quill-95.com^
 ||quillchant14.com^
 ||qwb.wpoler.help^
+||qwe.santa-clara-1.storage.gcore.dev^
 ||qwe2.b-cdn.net^
 ||qwen-code-assets.oss-cn-hangzhou.aliyuncs.com^
+||qwer.santa-clara-1.storage.gcore.dev^
 ||qwfwhg4.lol^
 ||qxb.renwr.life^
 ||qyp.hyperseqk.icu^
@@ -1791,7 +1808,11 @@
 ||rbxaimbot.com^
 ||rbxhub.app^
 ||rbxhub.pro^
+||rbxmulti.live^
 ||rbxmulti.pro^
+||rbxnexus.me^
+||rbxshade.com^
+||rbxtool.me^
 ||rdm.91yunma.cn^
 ||re-id-v3.com^
 ||reaffirm-neatness-rigid.ngrok-free.dev^
@@ -1813,7 +1834,6 @@
 ||release-activation.sbs^
 ||remote-helpdesk.com^
 ||render-96.com^
-||repo.huaweicloud.com^
 ||rerollnow.cc^
 ||res.stackra.io^
 ||res2.topkitss.icu^
@@ -1830,6 +1850,7 @@
 ||rmm.smartscreen.lifestyle^
 ||rmp.computer^
 ||ro-shade.lol^
+||ro-shade.top^
 ||robertrowe.com^
 ||robertsonelectrlcal.screenconnect.com^
 ||robinhood.media^
@@ -1843,9 +1864,11 @@
 ||roblxploit.com^
 ||roboth.ir^
 ||rockymountainstoneart.screenconnect.com^
+||roclone.com^
 ||romeopirlanta.com^
 ||roptik.com^
 ||roshadedownload.icu^
+||roshaders.cc^
 ||rosidlhassan.com^
 ||rough-glade-bfc8.pentagon-e8b.workers.dev^
 ||rough-truth-e072.publicftpresend.workers.dev^
@@ -1959,6 +1982,7 @@
 ||shiny-morning-e2c1.firma2.workers.dev^
 ||shipminttracking.net^
 ||shqdown.ggzuhao.com^
+||shwe5.com^
 ||sidebyside26.org^
 ||siedle-balkan.com^
 ||sierra.gerhodd.com^
@@ -2007,6 +2031,7 @@
 ||soft-place.top^
 ||soft-queen-7e9a.maggiejonhson23.workers.dev^
 ||soft.110route.com^
+||soft.wsyhn.com^
 ||softbank126023203236.bbtec.net^
 ||softdl.360tpcdn.com^
 ||softdl2.360tpcdn.com^
@@ -2019,6 +2044,7 @@
 ||solidapi.icu^
 ||soliq-qaytarish.pro^
 ||soniamart.com^
+||sooyun-hongkong.com.cn^
 ||sooyun-yun.com.cn^
 ||sosaiem21516.pages.dev^
 ||sosaiem217.pages.dev^
@@ -2064,7 +2090,6 @@
 ||statementreaderdownload.com^
 ||static.3001.net^
 ||static.filecr.com^
-||static.ilclock.com^
 ||static.startcode.cyou^
 ||static.tnkjmec.com^
 ||static.topxgun.com^
@@ -2108,11 +2133,11 @@
 ||sugarfreedcupcake.co.za^
 ||summitcapitalpatners.info^
 ||summitcapitalpatners.ink^
-||sumnitasinvestment.com^
 ||sun.ekkere.icu^
 ||sunsundown.com^
 ||supchat.cc^
 ||superdudesjr.com^
+||support.clz.kr^
 ||support.connectuser.store^
 ||surround-tough-method-zinc.trycloudflare.com^
 ||surun.info^
@@ -2197,6 +2222,7 @@
 ||tom.eqraa.org.sa^
 ||tom2.mitechsystems.net^
 ||tool.nffnj.workers.dev^
+||toolkit-donwload-app.rest^
 ||tools.bombay.st^
 ||tools.lumma.cy^
 ||toolshare.com.tr^
@@ -2207,6 +2233,7 @@
 ||tpp.om-stock.com^
 ||trabzonmegareklamllc.shop^
 ||trail-99.com^
+||transparenciacanaa.com.br^
 ||transportfadila.com^
 ||tray.gerhodd.com^
 ||tray31.gerhodd.com^
@@ -2334,6 +2361,7 @@
 ||vine-linen.com^
 ||virtual-video-session.com^
 ||visam.info^
+||vizyonuniversitesi.com.tr^
 ||vizyonuniversitesi.web.tr^
 ||voidgame.ink^
 ||voxuv.com^
@@ -2408,11 +2436,11 @@
 ||wuming0.tech^
 ||wurstclient.org^
 ||ww.menara5d.net^
-||wwalucircle.com^
 ||wwce.hellowortnm.cn^
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
 ||www-featherwallet.com^
 ||www-featherwallet.org^
+||www2.0zz0.com^
 ||www999999asgasg-1327129302.cos.ap-chengdu.myqcloud.com^
 ||www999999safagqwhg-1327129302.cos.ap-chengdu.myqcloud.com^
 ||wwwiiisss.oss-ap-northeast-1.aliyuncs.com^
@@ -2459,6 +2487,7 @@
 ||youtransfer.net^
 ||yu8y1w.oss-cn-beijing.aliyuncs.com^
 ||yy-1511015798.cos.ap-guangzhou.myqcloud.com^
+||z-token.vercel.app^
 ||zaluposs.com^
 ||zamilgroups.com^
 ||zanderrealestate.com^
@@ -2471,9 +2500,9 @@
 ||zidongdazi.pages.dev^
 ||ziio.oss-ap-southeast-1.aliyuncs.com^
 ||zimzar.site^
+||zingotext.pages.dev^
 ||zip.dailytechinsight.com^
 ||zone21.gerhodd.com^
 ||zsdrt67ki834567.mypressonline.com^
 ||zuawjtuceszhrdvkgsrd.supabase.co^
 ||zumvu.net^
-||zunimar.cl^
