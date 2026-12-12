@@ -1,16 +1,11 @@
 ! Title: Point Action Blocklist: roku
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku-onlydomains.txt
-! Synced: 2026-11-28 07:54 UTC
-! Entries: 61 (removed 0 allow-listed)
+! Synced: 2026-12-12 05:54 UTC
+! Entries: 54 (removed 0 allow-listed)
 !
 ||acr.roku.com^
 ||ad-eng.prod.rpay.int.roku.com^
 ||ad-eng.staging.rpay.int.roku.com^
-||adeng-identity-prod3.bdp.roku.com^
-||adeng-looker-bi-oneview-prod-1001.bdp.roku.com^
-||adeng-looker-dev-1001.bdp.roku.com^
-||adeng-looker-dev-1003.bdp.roku.com^
-||adi-airflow.bdp.roku.com^
 ||ads-aka-us-east-1.delivery.roku.com^
 ||ads-aka-us-west-2.delivery.roku.com^
 ||ads-cf-us-east-1.delivery.roku.com^
@@ -43,13 +38,11 @@
 ||blog-advertising.msc.roku.com^
 ||cloudservices.roku.com^
 ||customer-feedbacks.web.roku.com^
-||giga.logs.staging.roku.com^
 ||h4g3z1-native-roku.web.app^
 ||item-tracking.dev.sr.roku.com^
-||logs.dev.sr.roku.com^
 ||logs.prod.ap.int.roku.com^
 ||logs.roku.com^
-||logs.sr.roku.com^
+||logs.staging.roku.com^
 ||pixel.staging.web.roku.com^
 ||pixel.web.roku.com^
 ||ravm-staging.data.roku.com^

@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: lgwebos
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.lgwebos-onlydomains.txt
-! Synced: 2026-11-28 20:09 UTC
-! Entries: 462 (removed 0 allow-listed)
+! Synced: 2026-12-12 05:54 UTC
+! Entries: 463 (removed 0 allow-listed)
 !
 ||ads.lgtvcommon.com^
 ||adts.lgtvcommon.com^
@@ -240,6 +240,7 @@
 ||ke-rdx2-lgtvsdp-com.aws-prd.net^
 ||kg-ad-lgsmartad-com.aws-prd.net^
 ||kg-info-lgsmartad-com.aws-prd.net^
+||kg-rdx2-lgtvsdp-com.aws-prd.net^
 ||kh-ad-lgsmartad-com.aws-prd.net^
 ||kh-info-lgsmartad-com.aws-prd.net^
 ||kh-rdx2-lgtvsdp-com.aws-prd.net^

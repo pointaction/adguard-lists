@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: urlhaus
 ! Source: https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh.txt
-! Synced: 2026-12-11 05:54 UTC
-! Entries: 2516 (removed 0 allow-listed)
+! Synced: 2026-12-12 05:54 UTC
+! Entries: 2528 (removed 0 allow-listed)
 !
 ||0.232.205.92.host.secureserver.net^
 ||035bc-ff4b-4cab-bca6-2b633b15def0.gorsefield.cc^
@@ -21,6 +21,8 @@
 ||1628394.xyz^
 ||167-148-195-171.sslip.io^
 ||1717.1000uc.com^
+||178.248.3.202.ll.sta.mana.pf^
+||179.248.3.202.ll.sta.mana.pf^
 ||18tllktok.xyz^
 ||195.178.110.200.sslip.io^
 ||198-macros.com^
@@ -164,6 +166,7 @@
 ||api-relay.cc^
 ||api-runelite.net^
 ||api-willserver.phonkstyle-workers.workers.dev^
+||api.9hits.com^
 ||api.darkside.cy^
 ||api.jsonbin.io^
 ||api.jsonstorage.net^
@@ -307,13 +310,11 @@
 ||bold-surf-424f.abdullahscofield34.workers.dev^
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
-||bookchins.com^
 ||boost-19.com^
 ||boost-90.com^
 ||boost56.gerhodd.com^
 ||boowellness.screenconnect.com^
 ||boramar.es^
-||bot.devnguvcl.dev^
 ||bot.lithium.zone^
 ||botcheck-cf.top^
 ||box.gerhodd.com^
@@ -449,7 +450,6 @@
 ||ckdf.hypstok.info^
 ||ckdg.hypstok.info^
 ||ckdh.hypstok.info^
-||cl.ssouy.com^
 ||clarkstonfamilydental.screenconnect.com^
 ||class1004.dothome.co.kr^
 ||claude-flare-verification.vercel.app^
@@ -532,6 +532,7 @@
 ||d17wy7mzcv4fy2.cloudfront.net^
 ||d1k4ozb5t9l7ci.cloudfront.net^
 ||d2314eac.solaraweb-alj.pages.dev^
+||d2logistics.screenconnect.com^
 ||d3cciiowg5l3jx.cloudfront.net^
 ||d78aab4760-db52-74aaa652cd4f.embergrab.cc^
 ||da7wg.realtimefuturedev.buzz^
@@ -599,6 +600,7 @@
 ||divinex.to^
 ||dklak.cam^
 ||dl.1003b.56a.com^
+||dl.2345.com^
 ||dl.atlas101.us.kg^
 ||dl.bloodfoga.xyz^
 ||dl.downloadonly.me^
@@ -610,6 +612,8 @@
 ||dleoxp.tos-cn-beijing.volces.com^
 ||dlied6.bytes.tcdnos.com^
 ||dlied6.yz.tcdnos.com^
+||dlk7m2xq.0dp.workers.dev^
+||dmoneii.com^
 ||dnf.gampangjepe.org^
 ||dnswwt.club^
 ||do.opinionvip.club^
@@ -690,7 +694,6 @@
 ||draft-loop.com^
 ||dreambot.cc^
 ||dreambot.info^
-||dreamwatchevent.com^
 ||drgenov.com^
 ||drift.gerhodd.com^
 ||drift94.gerhodd.com^
@@ -700,7 +703,6 @@
 ||dttjjkkllzbvesjzndtp.vercel.app^
 ||dual2watch.com^
 ||dubapkg.cmcmcdn.com^
-||dudn.xyz^
 ||duelvalenza.it^
 ||dulivo.vu^
 ||dulkir-mod.com^
@@ -932,6 +934,7 @@
 ||genovaw.com^
 ||geoxsecurity.ro^
 ||gestordeconfort.com^
+||gestroom.it^
 ||get-auvorax.cyou^
 ||get.acitvated.win^
 ||get.acivated.win^
@@ -1067,6 +1070,7 @@
 ||hollingsworthkelley.com^
 ||holodeo.net^
 ||holymodos.top^
+||home-client-stetament.online^
 ||hop.rzdio.icu^
 ||hopiumsosaiem.pages.dev^
 ||horion-static.pages.dev^
@@ -1135,6 +1139,7 @@
 ||importexportsgenius.com^
 ||incypreaw.pages.dev^
 ||infinitevote.com^
+||inini.kesug.com^
 ||injurylawsocal.com^
 ||intelli-sys.co.zw^
 ||intelligradeeducation.vicentecisnerospub.com^
@@ -1162,6 +1167,7 @@
 ||javb.omsules.life^
 ||jawaratekno.com^
 ||jcsncorp.screenconnect.com^
+||jd-forever.com^
 ||jdaram.com^
 ||jeff-davis1.screenconnect.com^
 ||jenavps.site^
@@ -1250,6 +1256,7 @@
 ||kuaifase-me.cn^
 ||kuakuawenjian.oss-cn-hangzhou.aliyuncs.com^
 ||kupunasvolpiano.com^
+||kurocat.net^
 ||kvartavpn.online^
 ||kyicadvisory.com^
 ||l.gb9.me^
@@ -1282,6 +1289,7 @@
 ||lianagomes.com.br^
 ||librehub.click^
 ||license-gateway.cc^
+||license-gateway.sbs^
 ||liesetaler.de^
 ||lightcord.one^
 ||likedrink.beer^
@@ -1359,6 +1367,7 @@
 ||mc.heyiwei.net^
 ||mccl.com.vn^
 ||meadow-facet.com^
+||measuring-highlight-weeks-close.trycloudflare.com^
 ||mebel-leningradka.ru^
 ||medises.co.kr^
 ||meeeinvite.info^
@@ -1578,7 +1587,6 @@
 ||ornm.top^
 ||osbot.net^
 ||osmb.net^
-||oss.cop.lat^
 ||oss.sky678.cc^
 ||otkrytkadnya.ru^
 ||ourbeam.tv^
@@ -1753,7 +1761,6 @@
 ||pub-d21b4190a47f45628c828456f23dd66e.r2.dev^
 ||pub-dafab31d7caf48478302d333de660bc3.r2.dev^
 ||pub-deebd68623a947eebf94757bdf8f090b.r2.dev^
-||pub-e10d56052d2542d0b2f74abed3691951.r2.dev^
 ||pub-e33c72ad3ac74028914da0187313eeb3.r2.dev^
 ||pub-e4396ac9c01344db998f3a97ab6a8226.r2.dev^
 ||pub-e95a23a0e3944ef49a26647f1ec168e0.r2.dev^
@@ -1845,6 +1852,7 @@
 ||release-activation.cc^
 ||release-activation.sbs^
 ||remote-helpdesk.com^
+||remote.apcsolutions.tech^
 ||render-96.com^
 ||rerollnow.cc^
 ||res.stackra.io^
@@ -1938,6 +1946,7 @@
 ||sayosay.cc^
 ||sbmods.top^
 ||sc.c1s.su^
+||sc.syiml.com^
 ||sceemite.com^
 ||schemaleap1.com^
 ||scjwc.screenconnect.com^
@@ -1974,6 +1983,7 @@
 ||seraitsgame.pages.dev^
 ||sert-info.icu^
 ||server.miranarts-top.cc^
+||server.toeicswt.co.kr^
 ||servoxs.com^
 ||setorderta.rest^
 ||setup31.gerhodd.com^
@@ -1982,8 +1992,10 @@
 ||sevt.mcgrorys.top^
 ||sg123.net^
 ||sgeseducation.com^
+||sgivertise.xyz^
 ||sgwv.jp^
 ||sh-mylike.com^
+||sh.classera.com^
 ||shaderzne.b-cdn.net^
 ||shaderzone.org^
 ||shadowbot-dih.pages.dev^
@@ -2108,6 +2120,7 @@
 ||static.tnkjmec.com^
 ||static.topxgun.com^
 ||static.youdm.cn^
+||static.zongheng.com^
 ||statist.site^
 ||stb.hypstok.info^
 ||stca.topickks.icu^
@@ -2223,7 +2236,6 @@
 ||threedrows.net^
 ||threejrev.com^
 ||tiacreation.club^
-||tinyurls.in^
 ||tiwanlinm.duckdns.org^
 ||tk-1464303226.cos.ap-guangzhou.myqcloud.com^
 ||tk-1500200614.cos.ap-guangzhou.myqcloud.com^
@@ -2245,7 +2257,6 @@
 ||topkitss.icu^
 ||torurr.click^
 ||totemstudios.xyz^
-||tpp.om-stock.com^
 ||trabzonmegareklamllc.shop^
 ||trail-99.com^
 ||transparenciacanaa.com.br^
@@ -2262,7 +2273,6 @@
 ||tronzadorasnng.com^
 ||trouserstreak.net^
 ||trtmyanmar.com^
-||true-soft.su^
 ||trueparadiselaser.mypi.co^
 ||trust-soft.cc^
 ||trustchecknes.com^
@@ -2286,7 +2296,6 @@
 ||twenlesx.fixlow.shop^
 ||twentytwen.fixlow.shop^
 ||twitch.tj^
-||twu-hwt.org^
 ||txp.fixlow.shop^
 ||txt.fixlow.shop^
 ||txxt.fixlow.shop^
@@ -2297,6 +2306,7 @@
 ||uber-joeleasing.de^
 ||udn48vb.com^
 ||unby6r.oss-cn-beijing.aliyuncs.com^
+||union.macoms.la^
 ||unlock-tool.cc^
 ||unlock-tools.org^
 ||unlocktool.click^
@@ -2307,6 +2317,7 @@
 ||unoplaytogether.com^
 ||unoplayy.com^
 ||unostroagesdeel.cc^
+||unoworldplay.com^
 ||unrealclient.pages.dev^
 ||up.devmicro7.workers.dev^
 ||up.sb^
@@ -2331,7 +2342,6 @@
 ||v15.next.forgejo.org^
 ||v2rabhrpc.oss-ap-southeast-1.aliyuncs.com^
 ||v5q.eu^
-||v7yp4wts.fourstarcampground.com^
 ||vaamsmgfreocmroe-1342087530.cos.sa-saopaulo.myqcloud.com^
 ||vahanechalan.duckdns.org^
 ||vaibhavtripathi.in^
@@ -2378,6 +2388,7 @@
 ||vizyonuniversitesi.com.tr^
 ||vizyonuniversitesi.web.tr^
 ||voidgame.ink^
+||vorza.top^
 ||voxuv.com^
 ||vpn-online-free-click.pages.dev^
 ||vpn-online-free.click^
@@ -2489,6 +2500,7 @@
 ||yakult-hk.com^
 ||yaniatbisb.duckdns.org^
 ||ybgctdtbzvgpdxjivafy.supabase.co^
+||yektamehr.com^
 ||yekyahora.com^
 ||yelahaye.surf^
 ||yifayiapp.oss-cn-hongkong.aliyuncs.com^

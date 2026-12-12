@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: samsung
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.samsung-onlydomains.txt
-! Synced: 2026-12-05 07:53 UTC
-! Entries: 199 (removed 0 allow-listed)
+! Synced: 2026-12-12 05:54 UTC
+! Entries: 194 (removed 0 allow-listed)
 !
 ||acr-au-prd.samsungcloud.tv^
 ||acr-br-prd.samsungcloud.tv^
@@ -21,8 +21,6 @@
 ||analytics.mpay.samsung.com^
 ||analytics.samsungedo.com^
 ||analytics.samsungknox.com^
-||api-analytics-qa.samsungknox.com^
-||api-samsung.swypeconnect.com^
 ||api.runestone.samsung.com^
 ||apu.samsungelectronics.com^
 ||b2banalytics.samsungknox.com^
@@ -61,13 +59,11 @@
 ||images.ssbusiness.samsung.com^
 ||invitation.samsungiotcloud.com^
 ||kpu.samsungelectronics.com^
-||lbs-samsung.swypeconnect.com^
 ||lp.americas.business.samsung.com^
 ||lp.apac.business.samsung.com^
 ||lp.mkt-email.samsungsds.com^
 ||lp.smartbusiness.samsung.com^
 ||matomo.samsungsdibs.at^
-||metric.account-samsung.com^
 ||moai-dev-samsung.com^
 ||nmetrics.samsung.com^
 ||nmetrics.samsungmobile.com^
@@ -102,7 +98,6 @@
 ||samsungads.com^
 ||samsungafrica.demdex.net^
 ||samsungafrica.tt.omtrdc.net^
-||samsungallstore.com^
 ||samsungau.api.useinsider.com^
 ||samsungau.demdex.net^
 ||samsungbenelux.tt.omtrdc.net^
