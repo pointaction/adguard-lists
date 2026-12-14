@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: goodbye-ads
 ! Source: https://cdn.jsdelivr.net/gh/jerryn70/GoodbyeAds@master/Formats/GoodbyeAds-AdBlock-Filter.txt
-! Synced: 2026-12-13 04:31 UTC
-! Entries: 277474 (removed 269 allow-listed)
+! Synced: 2026-12-14 03:48 UTC
+! Entries: 277473 (removed 270 allow-listed)
 !
 ||0--skitch--0.tt.omtrdc.net^
 ||0-0-0-birkart-clws-ifs-globalmn.net.daraz.com^
@@ -49973,7 +49973,6 @@
 ||adservice.google.gy^
 ||adservice.google.hn^
 ||adservice.google.ht^
-||adservice.google.hu^
 ||adservice.google.im^
 ||adservice.google.iq^
 ||adservice.google.is^
@@ -50010,7 +50009,6 @@
 ||adservice.google.sc^
 ||adservice.google.sh^
 ||adservice.google.si^
-||adservice.google.sk^
 ||adservice.google.sm^
 ||adservice.google.sn^
 ||adservice.google.so^
@@ -70780,6 +70778,7 @@
 ||c2683.dotomi.com^
 ||c26b742fa3.com^
 ||c2729.dotomi.com^
+||c2827.dotomi.com^
 ||c2830.dotomi.com^
 ||c2842.dotomi.com^
 ||c2846.dotomi.com^
@@ -70791,6 +70790,7 @@
 ||c2966.dotomi.com^
 ||c2981.dotomi.com^
 ||c2982.dotomi.com^
+||c2990.dotomi.com^
 ||c2997.dotomi.com^
 ||c2a0076d.xyz^
 ||c2c24.pl^
@@ -100151,7 +100151,6 @@
 ||ek6-y.tlnk.io^
 ||ek7rdxi74a57m4a7.assets.net.daraz.com^
 ||ek7rdxi74a57m4a7.dcsportal.0-astrologie.net.daraz.com^
-||ek8.voyage-prive.com^
 ||ekassa.net.shop.com.mm^
 ||ekb-tv.ru^
 ||ekccu.com.102.112.2o7.net^
