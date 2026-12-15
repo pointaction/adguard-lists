@@ -1,6 +1,6 @@
 ! Title: Point Action Blocklist: haGeZi-pro++
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt
-! Synced: 2026-12-15 10:06 UTC
+! Synced: 2026-12-15 16:55 UTC
 ! Entries: 252652 (removed 114 allow-listed)
 !
 ||0--4.com^
@@ -19559,7 +19559,7 @@
 ||adservice.google.pn^
 ||adservice.google.ps^
 ||adservice.google.pt^
-||adservice.google.ro^
+||adservice.google.rs^
 ||adservice.google.rw^
 ||adservice.google.sc^
 ||adservice.google.sh^
