@@ -38,7 +38,7 @@ Note: Technitium DNS Server and Network is setup with full private recursion.
 
 <!-- STATS:START -->
 
-_Last updated: 2026-12-15 16:45 UTC_
+_Last updated: 2026-12-15 17:00 UTC_
 
 | List | Allow rules | Block rules |
 |------|------------:|------------:|
@@ -47,32 +47,35 @@ _Last updated: 2026-12-15 16:45 UTC_
 | `pasallow-completewhitelist.txt` | 7,827 | — |
 | `pasallow-referral.txt` | 1,322 | — |
 | `pasblacklist.txt` | — | 378 |
-| `pasblock-adguard-sdns.txt` | — | 204,968 |
-| `pasblock-adway.txt` | — | 6,465 |
+| `pasblock-adguard-sdns.txt` | — | 205,085 |
+| `pasblock-adway.txt` | — | 6,463 |
 | `pasblock-amazon.txt` | — | 361 |
 | `pasblock-apple.txt` | — | 98 |
 | `pasblock-completeblocklist.txt` | — | 2,343,870 |
 | `pasblock-dandelion-sprout.txt` | — | 11,473 |
+| `pasblock-fake.txt` | — | 9,776 |
 | `pasblock-gambling.txt` | — | 712,213 |
-| `pasblock-goodbye-ads.txt` | — | 277,472 |
+| `pasblock-goodbye-ads.txt` | — | 277,471 |
 | `pasblock-haGeZi-pro++.txt` | — | 252,652 |
 | `pasblock-huawei.txt` | — | 147 |
 | `pasblock-lgwebos.txt` | — | 463 |
 | `pasblock-microsoft.txt` | — | 399 |
 | `pasblock-native-oppo.txt` | — | 514 |
+| `pasblock-nrd14.txt` | — | 3,509,806 |
+| `pasblock-nrd7.txt` | — | 3,673,377 |
 | `pasblock-nsfw.txt` | — | 102,271 |
-| `pasblock-osid.txt` | — | 216,832 |
+| `pasblock-osid.txt` | — | 216,990 |
 | `pasblock-roku.txt` | — | 54 |
 | `pasblock-samsung.txt` | — | 194 |
 | `pasblock-tif.txt` | — | 846,533 |
 | `pasblock-tiktok.txt` | — | 542 |
-| `pasblock-urlhaus.txt` | — | 2,548 |
+| `pasblock-urlhaus.txt` | — | 2,537 |
 | `pasblock-vivo.txt` | — | 299 |
 | `pasblock-xiaomi.txt` | — | 364 |
 | `pasblock-youtube.txt` | — | 97,641 |
 | `paswhitelist.txt` | 17 | — |
-| **Total (sum)** | **15,989** | **5,078,751** |
-| **Total (unique domains)** | **8,113** | **2,344,130** |
+| **Total (sum)** | **15,989** | **12,271,971** |
+| **Total (unique domains)** | **8,113** | **9,327,210** |
 
 <!-- STATS:END -->
 

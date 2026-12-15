@@ -6,6 +6,16 @@ _Domains added and removed automatically by the sync workflows._
 
 ## 2026-12-15
 
+**Added: 7193445** (0 allow, 7193445 block)
+
+- block: `0--j.com`, `0-0-0-0.com`, `0-0-0.eu`, `0-0-1.xyz`, `0-0.fi`, `0-0.you`, `0-000.xyz`, `0-0dy.com`, `0-0nr5ojm-c-69.online`, `0-1-2.xyz`, `0-1.in`, `0-10000.xyz`, `0-1atita.site`, `0-200.xyz`, `0-3h52-029.net` _+7193430 more_
+
+**Removed: 462** (0 allow, 462 block)
+
+- block: `00b8w-7z2-r33m-mve2x-12122026-aa.pages.dev`, `00ef400e98.3a1ebd5d26.com`, `066b7e895c.com`, `071775839-n4htfnr-ejiungga-nwzcajj.pages.dev`, `0n13i-vyo-q2y3-gh05y-01122026-aa.pages.dev`, `12090cd892.com`, `142cee2.xelasiz.at`, `150.co.il`, `178.248.3.202.ll.sta.mana.pf`, `197c4632ea.com`, `198-macros.com`, `1x438-n5r-nscz-1nn17-04122026-aa.pages.dev`, `2-atd.pages.dev`, `2060thenewton.hostel.town`, `22qq-client.com` _+447 more_
+
+## 2026-12-15
+
 **Added: 2** (0 allow, 2 block)
 
 - block: `*.nextwea.com`, `nextwea.com`
