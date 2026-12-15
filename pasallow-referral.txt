@@ -1,7 +1,7 @@
 ! Title: Point Action Allowlist: referral
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/whitelist-referral-onlydomains.txt
-! Synced: 2026-12-14 03:56 UTC
-! Entries: 1320
+! Synced: 2026-12-15 10:15 UTC
+! Entries: 1322
 !
 @@||1-aclk.net^
 @@||1aurl.io^
@@ -157,7 +157,7 @@
 @@||adservice.google.nl^
 @@||adservice.google.no^
 @@||adservice.google.pl^
-@@||adservice.google.rs^
+@@||adservice.google.ro^
 @@||adservice.google.ru^
 @@||adservice.google.se^
 @@||adservice.google.sk^
@@ -238,14 +238,17 @@
 @@||app.us.adjust.com^
 @@||app1a.gateway.portal.outreach.io^
 @@||app1a.outreach.io^
+@@||app1c.gateway.portal.outreach.io^
 @@||app1c.outreach.io^
 @@||app1e.gateway.portal.outreach.io^
 @@||app1e.outreach.io^
+@@||app1f.gateway.portal.outreach.io^
 @@||app1f.outreach.io^
 @@||app2.salesmanago.pl^
 @@||app2a.gateway.portal.outreach.io^
 @@||app2a.outreach.io^
 @@||app2c.gateway.portal.outreach.io^
+@@||app2c.outreach.io^
 @@||app3.salesmanago.pl^
 @@||arttrk.com^
 @@||assets.ikhnaie.link^
@@ -272,7 +275,6 @@
 @@||awstrack.me^
 @@||aylink.co^
 @@||banners.livepartners.com^
-@@||bapi-01.moengage.com^
 @@||bapi-02.moengage.com^
 @@||bapi-04.moengage.com^
 @@||bcp.crwdcntrl.net^
@@ -295,7 +297,6 @@
 @@||botman.ninja^
 @@||breaknewz.com^
 @@||buff.ly^
-@@||bulletinweb.com^
 @@||c.apple.com^
 @@||c.hubz.pl^
 @@||c.kakaku.com^
@@ -324,6 +325,7 @@
 @@||cdn.e-pfg.exponea.com^
 @@||cdn.eu1.exponea.com^
 @@||cdn.exponea.com^
+@@||cdn.ftspecialist.exponea.com^
 @@||cdn.mie.exponea.com^
 @@||cdn.network.exponea.com^
 @@||cdn.pardot.com^
@@ -403,6 +405,7 @@
 @@||click.royalcaribbeanmarketing.com^
 @@||click.s.kohls.com^
 @@||click.s91.exacttarget.com^
+@@||click.simba.taobao.com^
 @@||click.singoo.cc^
 @@||click.snapshat.com^
 @@||click.taobao.com^
@@ -496,7 +499,6 @@
 @@||dpbolvw.net^
 @@||drivemetadata.io^
 @@||dt51.net^
-@@||dvr-cdn.exponea.com^
 @@||e-eu.customeriomail.com^
 @@||e-trk-eu.customeriomail.com^
 @@||e-trk.customeriomail.com^
@@ -539,7 +541,6 @@
 @@||fcd.autoads.asia^
 @@||fff.com.vn^
 @@||findschools.ca^
-@@||fis-iittala-cdn.exponea.com^
 @@||fr135.net^
 @@||fst.ink^
 @@||gaftrad.com^
@@ -607,8 +608,10 @@
 @@||imp.i104546.net^
 @@||imp.i116503.net^
 @@||imp.i154272.net^
+@@||imp.i215020.net^
 @@||imp.i254217.net^
 @@||imp.i305175.net^
+@@||imp.i310051.net^
 @@||imp.i319830.net^
 @@||imp.i326929.net^
 @@||imp.i346552.net^
@@ -679,7 +682,6 @@
 @@||localservicerl.com.au^
 @@||lt45.net^
 @@||m-3b5ue.custobar.com^
-@@||m-5gene.custobar.com^
 @@||m-6pyms.custobar.com^
 @@||m-7uz3v.custobar.com^
 @@||m-ax.custobar.com^
@@ -689,7 +691,6 @@
 @@||m-fi32s.custobar.com^
 @@||m-gs5w6.custobar.com^
 @@||m-gzmk5.custobar.com^
-@@||m-hbr.custobar.com^
 @@||m-hju7x.custobar.com^
 @@||m-jzt.custobar.com^
 @@||m-kpz.custobar.com^
@@ -701,11 +702,9 @@
 @@||m-sdcm5.custobar.com^
 @@||m-sgd5h.custobar.com^
 @@||m-she3s.custobar.com^
-@@||m-so.custobar.com^
 @@||m-szy.custobar.com^
 @@||m-tfe.custobar.com^
 @@||m-tmsif.custobar.com^
-@@||m-tp3tv.custobar.com^
 @@||m-vq63s.custobar.com^
 @@||m-zwhsc.custobar.com^
 @@||m.dq.com^
@@ -754,6 +753,8 @@
 @@||mkto-ab440036.com^
 @@||mkto-ab450015.com^
 @@||mkto-ab460165.com^
+@@||mkto-ab530057.com^
+@@||mkto-ab550184.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
 @@||mkto-ab570128.com^
@@ -766,7 +767,6 @@
 @@||mkto-h0163.com^
 @@||mkto-lon020062.com^
 @@||mkto-lon020336.com^
-@@||mkto-lon030249.com^
 @@||mkto-lon030291.com^
 @@||mkto-lon040102.com^
 @@||mkto-lon050143.com^
@@ -785,6 +785,8 @@
 @@||mkto-nld1020221.com^
 @@||mkto-nld1030007.com^
 @@||mkto-nld1050103.com^
+@@||mkto-nld1050130.com^
+@@||mkto-nld1050162.com^
 @@||mkto-sj010104.com^
 @@||mkto-sj010128.com^
 @@||mkto-sj010203.com^
@@ -807,13 +809,13 @@
 @@||mkto-sj310061.com^
 @@||mkto-sj320080.com^
 @@||mkto-sj330006.com^
-@@||mkto-sj360142.com^
 @@||mkto-sj380103.com^
 @@||mkto-sjg0030.com^
 @@||mkto-sjh0178.com^
 @@||mkto-sji0183.com^
 @@||mkto-sjo0288.com^
 @@||mkto-sn020063.com^
+@@||mkto-sn040166.com^
 @@||mkto-test.com^
 @@||mkto-trk.cisco.com^
 @@||mktoweb.com^
@@ -1068,6 +1070,7 @@
 @@||stendia.co.uk^
 @@||stvkr.com^
 @@||suite1-cf.emarsys.net^
+@@||suite1.emarsys.net^
 @@||suite10.emarsys.net^
 @@||suite11.emarsys.net^
 @@||suite12.emarsys.net^
@@ -1114,11 +1117,9 @@
 @@||suite58-cf.emarsys.net^
 @@||suite58.emarsys.net^
 @@||suite59.emarsys.net^
-@@||suite6-cf.emarsys.net^
 @@||suite6.emarsys.net^
 @@||suite60.emarsys.net^
 @@||suite63.emarsys.net^
-@@||suite67-cf.emarsys.net^
 @@||suite7-cf.emarsys.net^
 @@||suite7.emarsys.net^
 @@||suite8.emarsys.net^
@@ -1220,7 +1221,6 @@
 @@||track.trafficguard.ai^
 @@||track.webgains.com^
 @@||track01.engagelab.email^
-@@||track02.engagelab.email^
 @@||track2.sendcloud.net^
 @@||track34102166105.effiliation.com^
 @@||track34102167160.effiliation.com^
@@ -1268,6 +1268,7 @@
 @@||tradetracker.com^
 @@||trck.easy-m.de^
 @@||trck.fttrck.net^
+@@||trck.linkster.co^
 @@||trck.wargaming.net^
 @@||trk-eu.customer.io^
 @@||trk.affapp.io^
@@ -1288,6 +1289,7 @@
 @@||trk.thewanderclub.com^
 @@||trk.wewotrk.com^
 @@||trk2.genieshopping.com^
+@@||trkjkamaret.com^
 @@||trkn.us^
 @@||trkrcc.com^
 @@||ts.tradetracker.net^
