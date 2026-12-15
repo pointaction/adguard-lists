@@ -4,6 +4,12 @@ _Domains added and removed automatically by the sync workflows._
 
 <!-- CHANGELOG:TOP -->
 
+## 2026-12-15
+
+**Added: 2** (0 allow, 2 block)
+
+- block: `*.nextwea.com`, `nextwea.com`
+
 ## 2026-11-26
 
 **Added: 16927** (8 allow, 16919 block)

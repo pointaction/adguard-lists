@@ -38,41 +38,41 @@ Note: Technitium DNS Server and Network is setup with full private recursion.
 
 <!-- STATS:START -->
 
-_Last updated: 2026-11-26 18:11 UTC_
+_Last updated: 2026-12-15 16:45 UTC_
 
 | List | Allow rules | Block rules |
 |------|------------:|------------:|
 | `false-positive-fixes.txt` | 288 | — |
 | `pasallow-badblock.txt` | 6,535 | — |
-| `pasallow-completewhitelist.txt` | 7,964 | — |
-| `pasallow-referral.txt` | 1,460 | — |
-| `pasblacklist.txt` | — | 376 |
-| `pasblock-adguard-sdns.txt` | — | 194,170 |
+| `pasallow-completewhitelist.txt` | 7,827 | — |
+| `pasallow-referral.txt` | 1,322 | — |
+| `pasblacklist.txt` | — | 378 |
+| `pasblock-adguard-sdns.txt` | — | 204,968 |
 | `pasblock-adway.txt` | — | 6,465 |
-| `pasblock-amazon.txt` | — | 378 |
-| `pasblock-apple.txt` | — | 105 |
-| `pasblock-completeblocklist.txt` | — | 2,472,717 |
+| `pasblock-amazon.txt` | — | 361 |
+| `pasblock-apple.txt` | — | 98 |
+| `pasblock-completeblocklist.txt` | — | 2,343,870 |
 | `pasblock-dandelion-sprout.txt` | — | 11,473 |
-| `pasblock-gambling.txt` | — | 700,946 |
-| `pasblock-goodbye-ads.txt` | — | 277,467 |
-| `pasblock-haGeZi-pro++.txt` | — | 251,774 |
-| `pasblock-huawei.txt` | — | 148 |
-| `pasblock-lgwebos.txt` | — | 461 |
-| `pasblock-microsoft.txt` | — | 394 |
-| `pasblock-native-oppo.txt` | — | 532 |
-| `pasblock-nsfw.txt` | — | 80,514 |
-| `pasblock-osid.txt` | — | 222,087 |
-| `pasblock-roku.txt` | — | 64 |
-| `pasblock-samsung.txt` | — | 201 |
-| `pasblock-tif.txt` | — | 1,092,411 |
-| `pasblock-tiktok.txt` | — | 553 |
-| `pasblock-urlhaus.txt` | — | 2,159 |
-| `pasblock-vivo.txt` | — | 302 |
-| `pasblock-xiaomi.txt` | — | 411 |
+| `pasblock-gambling.txt` | — | 712,213 |
+| `pasblock-goodbye-ads.txt` | — | 277,472 |
+| `pasblock-haGeZi-pro++.txt` | — | 252,652 |
+| `pasblock-huawei.txt` | — | 147 |
+| `pasblock-lgwebos.txt` | — | 463 |
+| `pasblock-microsoft.txt` | — | 399 |
+| `pasblock-native-oppo.txt` | — | 514 |
+| `pasblock-nsfw.txt` | — | 102,271 |
+| `pasblock-osid.txt` | — | 216,832 |
+| `pasblock-roku.txt` | — | 54 |
+| `pasblock-samsung.txt` | — | 194 |
+| `pasblock-tif.txt` | — | 846,533 |
+| `pasblock-tiktok.txt` | — | 542 |
+| `pasblock-urlhaus.txt` | — | 2,548 |
+| `pasblock-vivo.txt` | — | 299 |
+| `pasblock-xiaomi.txt` | — | 364 |
 | `pasblock-youtube.txt` | — | 97,641 |
 | `paswhitelist.txt` | 17 | — |
-| **Total (sum)** | **16,264** | **5,413,749** |
-| **Total (unique domains)** | **8,250** | **2,472,963** |
+| **Total (sum)** | **15,989** | **5,078,751** |
+| **Total (unique domains)** | **8,113** | **2,344,130** |
 
 <!-- STATS:END -->
 
