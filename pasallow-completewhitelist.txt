@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-15 10:20 UTC
-! Entries: 7827
+! Generated: 2026-12-16 21:25 UTC
+! Entries: 7829
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -983,6 +983,7 @@
 @@||bam.entelpcs.cl^
 @@||banners.livepartners.com^
 @@||bap.aws.opennetworkexchange.net^
+@@||bapi-01.moengage.com^
 @@||bapi-02.moengage.com^
 @@||bapi-04.moengage.com^
 @@||baruch.az1.qualtrics.com^
@@ -1286,7 +1287,6 @@
 @@||cdn.e-pfg.exponea.com^
 @@||cdn.eu1.exponea.com^
 @@||cdn.exponea.com^
-@@||cdn.ftspecialist.exponea.com^
 @@||cdn.fwupd.org^
 @@||cdn.globalsigncdn.com^
 @@||cdn.globalsigncdn.com.cdn.cloudflare.net^
@@ -1488,7 +1488,6 @@
 @@||click.em.blizzard.com^
 @@||click.em.samsclub.com^
 @@||click.email.jcpenney.com^
-@@||click.email.microsoftemail.com^
 @@||click.email.oldnavy.com^
 @@||click.email.pamperedchef.com^
 @@||click.email.sonypictures.com^
@@ -1522,7 +1521,6 @@
 @@||click.royalcaribbeanmarketing.com^
 @@||click.s.kohls.com^
 @@||click.s91.exacttarget.com^
-@@||click.simba.taobao.com^
 @@||click.singoo.cc^
 @@||click.snapshat.com^
 @@||click.subscription.in.gov^
@@ -3673,7 +3671,6 @@
 @@||iliad-italia.it^
 @@||iliad.it^
 @@||iljmp.com^
-@@||image.email.microsoftemail.com^
 @@||imgs3.hcaptcha.com^
 @@||imh.s2.qa1.exacttarget.com^
 @@||immediatecaremedical.co.uk^
@@ -4178,6 +4175,7 @@
 @@||m-sdcm5.custobar.com^
 @@||m-sgd5h.custobar.com^
 @@||m-she3s.custobar.com^
+@@||m-so.custobar.com^
 @@||m-szy.custobar.com^
 @@||m-tfe.custobar.com^
 @@||m-tmsif.custobar.com^
@@ -4399,7 +4397,6 @@
 @@||missingkids.com^
 @@||mitmdetection.services.mozilla.com^
 @@||mjt.lu^
-@@||mkto-ab010150.com^
 @@||mkto-ab010164.com^
 @@||mkto-ab020242.com^
 @@||mkto-ab040081.com^
@@ -4417,6 +4414,7 @@
 @@||mkto-ab250115.com^
 @@||mkto-ab250167.com^
 @@||mkto-ab300154.com^
+@@||mkto-ab350042.com^
 @@||mkto-ab390033.com^
 @@||mkto-ab410098.com^
 @@||mkto-ab420198.com^
@@ -4434,15 +4432,18 @@
 @@||mkto-ab580004.com^
 @@||mkto-ab630042.com^
 @@||mkto-ab680085.com^
-@@||mkto-abj0022.com^
+@@||mkto-ab690132.com^
+@@||mkto-abm0229.com^
 @@||mkto-cs0007.com^
 @@||mkto-d0071.com^
 @@||mkto-h0163.com^
 @@||mkto-lon020062.com^
 @@||mkto-lon020336.com^
+@@||mkto-lon030249.com^
 @@||mkto-lon030291.com^
 @@||mkto-lon040102.com^
 @@||mkto-lon050143.com^
+@@||mkto-lon060213.com^
 @@||mkto-lon070075.com^
 @@||mkto-lon080059.com^
 @@||mkto-lon090040.com^
@@ -4451,7 +4452,6 @@
 @@||mkto-mlm10030005.com^
 @@||mkto-mlm10040018.com^
 @@||mkto-nld1010057.com^
-@@||mkto-nld1020025.com^
 @@||mkto-nld1020084.com^
 @@||mkto-nld1020138.com^
 @@||mkto-nld1020182.com^
@@ -4482,6 +4482,7 @@
 @@||mkto-sj310061.com^
 @@||mkto-sj320080.com^
 @@||mkto-sj330006.com^
+@@||mkto-sj360142.com^
 @@||mkto-sj380103.com^
 @@||mkto-sjg0030.com^
 @@||mkto-sjh0178.com^
@@ -6005,6 +6006,7 @@
 @@||routerfeedback.asus.com^
 @@||routerlogin.com^
 @@||routerlogin.net^
+@@||rozetka-cdn.exponea.com^
 @@||rpm.librewolf.net^
 @@||rpmfusion.org^
 @@||rsc.att.com^
@@ -6222,6 +6224,7 @@
 @@||sites.hscoscdn-ap1.net^
 @@||sites.hscoscdn-eu1.net^
 @@||sites.hscoscdn-na2.net^
+@@||sites.hscoscdn-na3.net^
 @@||sites.hscoscdn00.net^
 @@||sites.hscoscdn10.net^
 @@||sites.hscoscdn20.net^
@@ -6770,7 +6773,6 @@
 @@||track01.engagelab.email^
 @@||track2.sendcloud.net^
 @@||track34102166105.effiliation.com^
-@@||track34102167160.effiliation.com^
 @@||track35190150.effiliation.com^
 @@||trackcmp.net^
 @@||trackeame.com^
