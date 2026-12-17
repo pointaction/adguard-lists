@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-16 21:25 UTC
-! Entries: 7829
+! Generated: 2026-12-17 18:04 UTC
+! Entries: 7830
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -983,7 +983,6 @@
 @@||bam.entelpcs.cl^
 @@||banners.livepartners.com^
 @@||bap.aws.opennetworkexchange.net^
-@@||bapi-01.moengage.com^
 @@||bapi-02.moengage.com^
 @@||bapi-04.moengage.com^
 @@||baruch.az1.qualtrics.com^
@@ -1287,6 +1286,7 @@
 @@||cdn.e-pfg.exponea.com^
 @@||cdn.eu1.exponea.com^
 @@||cdn.exponea.com^
+@@||cdn.ftspecialist.exponea.com^
 @@||cdn.fwupd.org^
 @@||cdn.globalsigncdn.com^
 @@||cdn.globalsigncdn.com.cdn.cloudflare.net^
@@ -1521,6 +1521,7 @@
 @@||click.royalcaribbeanmarketing.com^
 @@||click.s.kohls.com^
 @@||click.s91.exacttarget.com^
+@@||click.simba.taobao.com^
 @@||click.singoo.cc^
 @@||click.snapshat.com^
 @@||click.subscription.in.gov^
@@ -4425,6 +4426,7 @@
 @@||mkto-ab450015.com^
 @@||mkto-ab460165.com^
 @@||mkto-ab530057.com^
+@@||mkto-ab550140.com^
 @@||mkto-ab550184.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
@@ -4469,6 +4471,7 @@
 @@||mkto-sj080251.com^
 @@||mkto-sj090132.com^
 @@||mkto-sj130243.com^
+@@||mkto-sj140007.com^
 @@||mkto-sj170174.com^
 @@||mkto-sj180011.com^
 @@||mkto-sj200201.com^
@@ -4482,7 +4485,6 @@
 @@||mkto-sj310061.com^
 @@||mkto-sj320080.com^
 @@||mkto-sj330006.com^
-@@||mkto-sj360142.com^
 @@||mkto-sj380103.com^
 @@||mkto-sjg0030.com^
 @@||mkto-sjh0178.com^
@@ -6224,7 +6226,6 @@
 @@||sites.hscoscdn-ap1.net^
 @@||sites.hscoscdn-eu1.net^
 @@||sites.hscoscdn-na2.net^
-@@||sites.hscoscdn-na3.net^
 @@||sites.hscoscdn00.net^
 @@||sites.hscoscdn10.net^
 @@||sites.hscoscdn20.net^
