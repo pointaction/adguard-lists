@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-18 17:54 UTC
-! Entries: 7829
+! Generated: 2026-12-19 17:19 UTC
+! Entries: 7825
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -303,7 +303,6 @@
 @@||aax-eu.amazon.sa^
 @@||aax-eu.amazon.se^
 @@||aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com^
-@@||aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com^
 @@||aax-events-cell01-cf.eu-central.3px.axp.amazon-adsystem.com^
 @@||aax-events-cell01-cf.eu-south.ono.axp.amazon-adsystem.com^
 @@||aax-events-cell01-cf.eu-west.aps.axp.amazon-adsystem.com^
@@ -609,6 +608,7 @@
 @@||alt7-mtalk.google.com^
 @@||alt8-mtalk.google.com^
 @@||altice.com^
+@@||alx-cdn.exponea.com^
 @@||alz.org^
 @@||alzfdn.org^
 @@||alzheimer.ca^
@@ -1284,10 +1284,8 @@
 @@||cdn.braze.eu^
 @@||cdn.calibour.net^
 @@||cdn.d-trust-cloudcrl.net^
-@@||cdn.e-pfg.exponea.com^
 @@||cdn.eu1.exponea.com^
 @@||cdn.exponea.com^
-@@||cdn.ftspecialist.exponea.com^
 @@||cdn.fwupd.org^
 @@||cdn.globalsigncdn.com^
 @@||cdn.globalsigncdn.com.cdn.cloudflare.net^
@@ -1441,6 +1439,7 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
+@@||cl.s13.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
 @@||cl.s6.exct.net^
@@ -1521,7 +1520,6 @@
 @@||click.royalcaribbeanmarketing.com^
 @@||click.s.kohls.com^
 @@||click.s91.exacttarget.com^
-@@||click.simba.taobao.com^
 @@||click.singoo.cc^
 @@||click.snapshat.com^
 @@||click.subscription.in.gov^
@@ -4433,7 +4431,6 @@
 @@||mkto-ab630042.com^
 @@||mkto-ab680085.com^
 @@||mkto-ab690132.com^
-@@||mkto-abm0229.com^
 @@||mkto-cs0007.com^
 @@||mkto-d0071.com^
 @@||mkto-h0163.com^
@@ -4476,7 +4473,6 @@
 @@||mkto-sj210111.com^
 @@||mkto-sj210170.com^
 @@||mkto-sj240021.com^
-@@||mkto-sj250062.com^
 @@||mkto-sj270080.com^
 @@||mkto-sj290040.com^
 @@||mkto-sj290167.com^
