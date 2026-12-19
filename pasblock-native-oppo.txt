@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: native-oppo
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.oppo-realme-onlydomains.txt
-! Synced: 2026-12-08 02:06 UTC
-! Entries: 514 (removed 0 allow-listed)
+! Synced: 2026-12-19 05:18 UTC
+! Entries: 512 (removed 0 allow-listed)
 !
 ||ad-growth-in.heytapmobile.com^
 ||ad-growth-ru.heytapmobile.com^
@@ -52,8 +52,6 @@
 ||appconf-ocs-us.heytapdl.com^
 ||appconf-sgp.heytapdl.com^
 ||appconf.heytapdownload.com^
-||bdapi-ads-in.heytapmobile.com^
-||bdapi-ads-sg.heytapmobile.com^
 ||br.ekatox.com^
 ||browser-api-au.heytapmobile.com^
 ||browser-api-br.heytapmobile.com^
