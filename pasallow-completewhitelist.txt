@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-20 17:30 UTC
-! Entries: 7821
+! Generated: 2026-12-21 21:18 UTC
+! Entries: 7822
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -1436,7 +1436,6 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
-@@||cl.s13.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
 @@||cl.s6.exct.net^
@@ -4004,6 +4003,7 @@
 @@||l.info.ms.aa.com^
 @@||l.lefigaro.fr^
 @@||l.neqty.net^
+@@||l.ouest-france.fr^
 @@||la.mirrors.clouvider.net^
 @@||lancasteruni.eu.qualtrics.com^
 @@||landing.sbb.ch^
@@ -4444,6 +4444,7 @@
 @@||mkto-mlm10010008.com^
 @@||mkto-mlm10030005.com^
 @@||mkto-mlm10040018.com^
+@@||mkto-mlm20020026.com^
 @@||mkto-nld1010057.com^
 @@||mkto-nld1020084.com^
 @@||mkto-nld1020138.com^
