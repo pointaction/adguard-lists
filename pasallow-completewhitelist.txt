@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-21 21:18 UTC
-! Entries: 7822
+! Generated: 2026-12-22 19:40 UTC
+! Entries: 7831
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -753,10 +753,13 @@
 @@||app1-h2.central.arubanetworks.com^
 @@||app1.central.arubanetworks.com^
 @@||app1a.gateway.portal.outreach.io^
+@@||app1a.outreach.io^
 @@||app1c.gateway.portal.outreach.io^
 @@||app1c.outreach.io^
 @@||app1e.gateway.portal.outreach.io^
 @@||app1e.outreach.io^
+@@||app1f.gateway.portal.outreach.io^
+@@||app1f.outreach.io^
 @@||app2-ap-ofc.central.arubanetworks.com^
 @@||app2-ap.central.arubanetworks.com^
 @@||app2-eu-ofc.central.arubanetworks.com^
@@ -766,6 +769,7 @@
 @@||app2a.gateway.portal.outreach.io^
 @@||app2a.outreach.io^
 @@||app2c.gateway.portal.outreach.io^
+@@||app2c.outreach.io^
 @@||app3.salesmanago.pl^
 @@||appattest.apple.com^
 @@||appattest.v.aaplimg.com^
@@ -979,6 +983,7 @@
 @@||bam.entelpcs.cl^
 @@||banners.livepartners.com^
 @@||bap.aws.opennetworkexchange.net^
+@@||bapi-01.moengage.com^
 @@||bapi-02.moengage.com^
 @@||bapi-04.moengage.com^
 @@||baruch.az1.qualtrics.com^
@@ -1436,6 +1441,7 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
+@@||cl.s13.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
 @@||cl.s6.exct.net^
@@ -1494,7 +1500,6 @@
 @@||click.holidayinnclubemail.com^
 @@||click.hulumail.com^
 @@||click.icptrack.com^
-@@||click.idprotect.experian.com^
 @@||click.instantink.hpsmart.com^
 @@||click.justwatch.com^
 @@||click.klarna.de^
@@ -1517,6 +1522,7 @@
 @@||click.royalcaribbeanmarketing.com^
 @@||click.s.kohls.com^
 @@||click.s91.exacttarget.com^
+@@||click.simba.taobao.com^
 @@||click.singoo.cc^
 @@||click.snapshat.com^
 @@||click.subscription.in.gov^
@@ -3675,7 +3681,9 @@
 @@||imovil.entelpcs.cl^
 @@||imovil.virginmobile.cl^
 @@||imp.i104546.net^
+@@||imp.i116503.net^
 @@||imp.i154272.net^
+@@||imp.i215020.net^
 @@||imp.i254217.net^
 @@||imp.i305175.net^
 @@||imp.i319830.net^
@@ -4418,6 +4426,7 @@
 @@||mkto-ab440036.com^
 @@||mkto-ab450015.com^
 @@||mkto-ab460165.com^
+@@||mkto-ab550140.com^
 @@||mkto-ab550184.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
@@ -4426,6 +4435,7 @@
 @@||mkto-ab630042.com^
 @@||mkto-ab680085.com^
 @@||mkto-ab690132.com^
+@@||mkto-abm0229.com^
 @@||mkto-cs0007.com^
 @@||mkto-d0071.com^
 @@||mkto-h0163.com^
@@ -6441,7 +6451,6 @@
 @@||suite6.emarsys.net^
 @@||suite60.emarsys.net^
 @@||suite63.emarsys.net^
-@@||suite67-cf.emarsys.net^
 @@||suite7-cf.emarsys.net^
 @@||suite7.emarsys.net^
 @@||suite8.emarsys.net^
