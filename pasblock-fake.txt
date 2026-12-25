@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: fake
 ! Source: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/fake.txt
-! Synced: 2026-12-24 18:48 UTC
-! Entries: 9668 (removed 0 allow-listed)
+! Synced: 2026-12-25 06:10 UTC
+! Entries: 9665 (removed 0 allow-listed)
 !
 ||01crypto.com^
 ||0dgwn.bemobtrcks.com^
@@ -619,6 +619,7 @@
 ||aurorastocks.com^
 ||aurorastore.pro^
 ||aurudium.com^
+||aurum-foundation.com^
 ||aurum.foundation^
 ||aussiecarsupplies.com^
 ||australiannewstoday.com^
@@ -719,7 +720,6 @@
 ||babyglueck.shop^
 ||babynippon.com^
 ||babyschlafsack-abc.de^
-||babywarepromo.com^
 ||bacharmohamed.com^
 ||bachmann-handel.de^
 ||bacigalupo-autoteile.de^
@@ -1356,7 +1356,6 @@
 ||brooksshoesuk.com^
 ||brotbackenshop.com^
 ||browningforsale.com^
-||brunateschuhewerksverkauf.de^
 ||brunnercampen.com^
 ||brunoberg.com^
 ||brunsohnbrennholz.de^
@@ -2616,7 +2615,6 @@
 ||ergo-brennholz.de^
 ||erinnersegel.com^
 ||erix9.myshopify.com^
-||erjteroerp.xyz^
 ||erleseneweine24.com^
 ||ermatransport.com^
 ||ernaehrungundenergie.de^
@@ -5250,7 +5248,6 @@
 ||ll-sheins.com^
 ||ller.net^
 ||lloydschuhesale.de^
-||lmfmotoculture.com^
 ||loadbike.com^
 ||lobrecht.net^
 ||locajardin.com^
@@ -5517,7 +5514,6 @@
 ||masculputernic.com^
 ||masogrodo.com^
 ||masonlinda.com^
-||massen.shop^
 ||masterbaushop.de^
 ||masters-dipl-kfm.de^
 ||masti.store^
@@ -8951,6 +8947,7 @@
 ||vanea-barfussschuhe.com^
 ||vanguarddetailco.com^
 ||vanofashion.de^
+||vanss.de^
 ||vantagetrades.com^
 ||vapegunstig.de^
 ||vapekitprime.com^
