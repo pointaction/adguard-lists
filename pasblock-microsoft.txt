@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: microsoft
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.winoffice-onlydomains.txt
-! Synced: 2026-12-19 05:18 UTC
-! Entries: 400 (removed 1 allow-listed)
+! Synced: 2026-12-26 05:59 UTC
+! Entries: 398 (removed 1 allow-listed)
 !
 ||a-ring-fallback.msedge.net^
 ||a-ring.msedge.net^
@@ -224,7 +224,6 @@
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
 ||measure.office.net.homeonair.net^
-||measure.office.net.intern.schreinereistumpf.de^
 ||measure.office.net.wifi.microdoc.com^
 ||metric.appex-rf.msn.com^
 ||mobileads.msn.com^
@@ -238,7 +237,6 @@
 ||nexxtv-events.servicebus.windows.net^
 ||noc-visio-telemetry.officeapps.live.com^
 ||o.xbox.com^
-||o365diagtelemetry.trafficmanager.net^
 ||oca.microsoft.com^
 ||office-events-data.trafficmanager.net^
 ||oms-analytics.trafficmanager.net^

@@ -1,19 +1,22 @@
 ! Title: Point Action Blocklist: nsfw
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/nsfw-onlydomains.txt
-! Synced: 2026-12-25 18:44 UTC
-! Entries: 315674 (removed 1 allow-listed)
+! Synced: 2026-12-26 05:59 UTC
+! Entries: 315650 (removed 1 allow-listed)
 !
 ||0-pussy.vip^
 ||00-44.net^
 ||00.mn^
 ||0000526.com^
-||0000p.vip^
+||0000o.vip^
 ||0000r.vip^
 ||0000s.vip^
+||0000w.vip^
 ||00011.cyou^
 ||0001p.com^
 ||0001xhamster.com^
+||00022.cyou^
 ||0002xxx.com^
+||00033.cyou^
 ||000351.xyz^
 ||000352.xyz^
 ||000353.xyz^
@@ -27,8 +30,10 @@
 ||0003xx.com^
 ||0003xxx.com^
 ||000403.xyz^
+||00044.cyou^
 ||0004xxx.com^
 ||0006xxx.com^
+||00077.cyou^
 ||0007xxx.com^
 ||00088.cyou^
 ||0008xxx.com^
@@ -129,6 +134,7 @@
 ||00artoferotica.com^
 ||00bbb.vip^
 ||00c1.com^
+||00ccc.vip^
 ||00chml.lol^
 ||00eee.vip^
 ||00eojl.garden^
@@ -139,7 +145,7 @@
 ||00jrzye.garden^
 ||00kk0.com^
 ||00kkk.vip^
-||00nnn.vip^
+||00mmm.vip^
 ||00ogqb.garden^
 ||00ooo.vip^
 ||00ppp.vip^
@@ -1648,6 +1654,7 @@
 ||110zh.com^
 ||110zl.com^
 ||110zu.com^
+||11100.cyou^
 ||1110av.com^
 ||1111customs.com^
 ||1111customsxxx.com^
@@ -1656,6 +1663,7 @@
 ||1111publishers.org^
 ||1111zv.com^
 ||11122.cyou^
+||11133.cyou^
 ||111371.xyz^
 ||111422.xyz^
 ||111433.xyz^
@@ -1663,6 +1671,7 @@
 ||11166.cyou^
 ||1116u.com^
 ||111744.xyz^
+||11177.cyou^
 ||111884.xyz^
 ||111902.xyz^
 ||111904.xyz^
@@ -1670,6 +1679,7 @@
 ||111906.xyz^
 ||111907.xyz^
 ||111908.xyz^
+||11199.cyou^
 ||111bu.com^
 ||111cjg.com^
 ||111eb.com^
@@ -1680,6 +1690,7 @@
 ||111sexcams.com^
 ||111um.com^
 ||111webcams.com^
+||11222.cyou^
 ||1125av.com^
 ||112ap.com^
 ||112aw.com^
@@ -1718,6 +1729,7 @@
 ||112xn.com^
 ||112xt.com^
 ||112zn.com^
+||11333.cyou^
 ||113af.com^
 ||113at.com^
 ||113ax.com^
@@ -1751,6 +1763,7 @@
 ||116ll.com^
 ||116mm.com^
 ||116ts.com^
+||11777.cyou^
 ||117e.top^
 ||117livechat.com^
 ||117nn.com^
@@ -1764,6 +1777,7 @@
 ||118sex.com^
 ||118tt.com^
 ||118vv.xyz^
+||11999.cyou^
 ||1199ma.com^
 ||119hs.com^
 ||119qs.com^
@@ -1788,6 +1802,7 @@
 ||11fcw.com^
 ||11foxy.com^
 ||11fu.cc^
+||11ggg.vip^
 ||11hentai.com^
 ||11hentai.net^
 ||11hhh.vip^
@@ -4689,7 +4704,6 @@
 ||220hs.com^
 ||220porno.ru^
 ||220tube.com^
-||22111.cyou^
 ||2211fang.com^
 ||221af.com^
 ||221bbn.com^
@@ -4740,6 +4754,7 @@
 ||224swd.garden^
 ||224va.com^
 ||224zai.com^
+||22555.cyou^
 ||2257compliance.org^
 ||225az.com^
 ||225hs.com^
@@ -4748,6 +4763,7 @@
 ||225oo.com^
 ||225sss.com^
 ||225vv.com^
+||22666.cyou^
 ||226682.xyz^
 ||226dq.love^
 ||226e.top^
@@ -4759,10 +4775,12 @@
 ||226va.com^
 ||226vb.com^
 ||226xe.com^
+||22777.cyou^
 ||227i.top^
 ||227va.com^
 ||227xf.com^
 ||227yu.com^
+||22888.cyou^
 ||2288ba.com^
 ||228bbw.ru^
 ||228d.top^
@@ -4888,7 +4906,6 @@
 ||22ssjj.com^
 ||22sskk.com^
 ||22sspp.com^
-||22sss.vip^
 ||22t15.com^
 ||22t17.com^
 ||22t23.com^
@@ -4899,8 +4916,8 @@
 ||22ttrr.com^
 ||22ttyy.com^
 ||22tv.com^
-||22uuu.vip^
 ||22v.xyz^
+||22vvv.vip^
 ||22www.vip^
 ||22xpxp.info^
 ||22xxhh.com^
@@ -7022,6 +7039,7 @@
 ||32xv9a.lol^
 ||32yiko.xyz^
 ||32zlshh7.cyou^
+||33000.cyou^
 ||330e.top^
 ||330jj.com^
 ||330nn.com^
@@ -7143,6 +7161,7 @@
 ||339ts.com^
 ||33aaa.vip^
 ||33fb.cc^
+||33fff.vip^
 ||33g80.com^
 ||33gaofa.com^
 ||33hcu.com^
@@ -7176,10 +7195,10 @@
 ||33lyou.bond^
 ||33maoff.com^
 ||33mmm.vip^
+||33nnn.vip^
 ||33oy.com^
 ||33porn.com^
 ||33porn.net^
-||33ppp.vip^
 ||33qqq.vip^
 ||33rbank.bond^
 ||33rbca.bond^
@@ -7193,6 +7212,7 @@
 ||33tete.com^
 ||33titi.com^
 ||33vodopada-sochi.ru^
+||33vvv.vip^
 ||33x15.com^
 ||33x21.com^
 ||33xxx.net^
@@ -9381,16 +9401,17 @@
 ||443tq03.cyou^
 ||444.coffee^
 ||44400.cyou^
+||44411.cyou^
 ||4444d.vip^
 ||4444e.vip^
-||4444i.vip^
 ||4444k.vip^
 ||4444n.vip^
 ||4444o.vip^
 ||4444p.vip^
 ||4444qw.com^
-||4444r.vip^
 ||4444y.vip^
+||44466.cyou^
+||44477.cyou^
 ||44488.cyou^
 ||44499.cyou^
 ||444cjg.com^
@@ -9422,6 +9443,7 @@
 ||44daoav.com^
 ||44ddd.vip^
 ||44fff.vip^
+||44ggg.vip^
 ||44iii.vip^
 ||44iit.com^
 ||44jjj.vip^
@@ -9431,7 +9453,9 @@
 ||44porno.com^
 ||44q.top^
 ||44qqq.vip^
+||44rrr.vip^
 ||44sex.com^
+||44sss.vip^
 ||44u13uo.top^
 ||44vgkosj.cyou^
 ||44vvv.vip^
@@ -11325,6 +11349,7 @@
 ||54xxxbluefilm.co.uk^
 ||54zt.com^
 ||54zzh.com^
+||55000.cyou^
 ||550909.com^
 ||550ee.com^
 ||550t.com^
@@ -11351,9 +11376,12 @@
 ||554t.top^
 ||554x.top^
 ||555.porn^
+||55500.cyou^
 ||55502.cc^
 ||555022.xyz^
+||55533.cyou^
 ||55544.cyou^
+||55566.cyou^
 ||555700.xyz^
 ||555740.com^
 ||555777.site^
@@ -12833,6 +12861,7 @@
 ||66ccc.vip^
 ||66club.lat^
 ||66dcom.bond^
+||66ddd.vip^
 ||66did.bond^
 ||66f-shipin.boats^
 ||66fq.xyz^
@@ -12853,6 +12882,7 @@
 ||66mmm.vip^
 ||66nnn.vip^
 ||66papapa.com^
+||66ppp.vip^
 ||66q29.com^
 ||66q37.com^
 ||66q53.com^
@@ -14313,6 +14343,7 @@
 ||777-partners.com^
 ||777-sexcams.com^
 ||777-talk.com^
+||77711.cyou^
 ||777132.xyz^
 ||777145.xyz^
 ||777148.xyz^
@@ -14325,6 +14356,7 @@
 ||777193.xyz^
 ||777208.xyz^
 ||777216.xyz^
+||77722.cyou^
 ||777240.xyz^
 ||777241.xyz^
 ||777242.xyz^
@@ -14338,6 +14370,7 @@
 ||777306.xyz^
 ||777309.xyz^
 ||777323.xyz^
+||77733.cyou^
 ||777339.xyz^
 ||777364.xyz^
 ||777378.xyz^
@@ -14350,7 +14383,9 @@
 ||777397.xyz^
 ||777398.xyz^
 ||77744.cyou^
+||77755.cyou^
 ||7775g.com^
+||77766.cyou^
 ||7777hao.com^
 ||7777w.bond^
 ||77799.cyou^
@@ -14408,10 +14443,11 @@
 ||779v.top^
 ||77b20.com^
 ||77b21.com^
+||77bbb.vip^
 ||77d8.com^
-||77ddd.vip^
 ||77fff.vip^
 ||77fk05.xyz^
+||77ggg.vip^
 ||77kcw3.com^
 ||77liveshow.com^
 ||77lll.vip^
@@ -14425,6 +14461,7 @@
 ||77s2.com^
 ||77singa.bond^
 ||77ssyy.com^
+||77uuu.vip^
 ||77vr.com^
 ||77y.us^
 ||77yyy.vip^
@@ -15378,6 +15415,7 @@
 ||888-miss.com^
 ||888-videos.com^
 ||88800.cyou^
+||88811.cyou^
 ||888142.xyz^
 ||888143.xyz^
 ||888145.xyz^
@@ -15432,6 +15470,7 @@
 ||888392.xyz^
 ||888394.xyz^
 ||888397.xyz^
+||88844.cyou^
 ||888504.xyz^
 ||888507.xyz^
 ||888524.xyz^
@@ -17470,9 +17509,10 @@
 ||999-meme.com^
 ||999-show.com^
 ||999-ut.com^
+||99911.cyou^
 ||99922.cyou^
 ||9992dy.com^
-||99944.cyou^
+||99933.cyou^
 ||9994dy.com^
 ||9995588.shop^
 ||9995588.xyz^
@@ -17868,10 +17908,8 @@
 ||9xmovie.fly^
 ||9xmovie.giving^
 ||9xmovie.gold^
-||9xmovie.lat^
 ||9xmovie.org^
 ||9xmovie.promo^
-||9xmovie.spa^
 ||9xmovies.cologne^
 ||9xmovies.exposed^
 ||9xmovies.fit^
@@ -20967,8 +21005,6 @@
 ||adultfiti.cfbx.jp^
 ||adultfitness.com^
 ||adultflameplay.beauty^
-||adultflamepro.lol^
-||adultflamezone.click^
 ||adultflashclub.com^
 ||adultflashgame.com^
 ||adultflashgames.co^
@@ -22050,9 +22086,6 @@
 ||adulttalentagency.com^
 ||adulttalentlist.com^
 ||adulttalk.net^
-||adultteasehub.cyou^
-||adultteasehub.forum^
-||adultteasepro.beauty^
 ||adultteasers.com^
 ||adultteens.info^
 ||adultteime.com^
@@ -29646,7 +29679,6 @@
 ||angar8.ru^
 ||angarsk-dd.com^
 ||angecarla.com^
-||angeguoji.com^
 ||angel-beauty-eye.com^
 ||angel-elite-escort.de^
 ||angel-girls.com^
@@ -30422,7 +30454,6 @@
 ||ankithbangaloreescorts.com^
 ||anklecuffs.net^
 ||ankora.gg^
-||ankulo.com^
 ||anlatv.cc^
 ||anlenemovecheck.com^
 ||anlnoejg.xyz^
@@ -38906,7 +38937,6 @@
 ||baincarter.com^
 ||bainianav.com^
 ||bainids.sbs^
-||bainltd.com^
 ||baino.com^
 ||baiou.cc^
 ||baipiaoking.com^
@@ -47642,7 +47672,6 @@
 ||bitchord.org^
 ||bitchporno.com^
 ||bitchpornx.info^
-||bitchpornxxx.com^
 ||bitchshit.com^
 ||bitchstop.com^
 ||bitchtopia.com^
@@ -50294,7 +50323,6 @@
 ||bokepjilbab.cc^
 ||bokepjilbab.click^
 ||bokepjilbab.in^
-||bokepjilbab.me^
 ||bokepjilbab.tokyo^
 ||bokepjilbab.video^
 ||bokepjilbab.vip^
@@ -53810,7 +53838,6 @@
 ||bubdzia.com^
 ||bubichat.com^
 ||buboqohu.asia^
-||bubuys.cn^
 ||bucaescort.info^
 ||bucaescort.org^
 ||bucaescortgo.xyz^
@@ -54678,6 +54705,7 @@
 ||bustyphonesexbabes.com^
 ||bustyphotos.com^
 ||bustypics.com^
+||bustypics.net^
 ||bustyplus.com^
 ||bustyporn.com^
 ||bustyporn.info^
@@ -67506,7 +67534,6 @@
 ||cnypysm.com^
 ||cnyq360.com^
 ||cnyswim.org^
-||cnyuce.com^
 ||cnyuchang.com^
 ||cnyuxing.com^
 ||cnzaov.com^
@@ -69090,7 +69117,6 @@
 ||coronaporno.sbs^
 ||coronavideo.info^
 ||coronavirusporn.net^
-||corpescort.com^
 ||corpguide.ru^
 ||corporal.com^
 ||corporalpunishmentblog.com^
@@ -72094,7 +72120,6 @@
 ||cuteporn.cc^
 ||cuteporn.life^
 ||cutepornmovies.com^
-||cutepornteen.com^
 ||cuteporntube.com^
 ||cuteporntv.com^
 ||cutepornvideos.pro^
@@ -75671,7 +75696,6 @@
 ||demonatthedoor.com^
 ||demonbondage.com^
 ||demoncamsex.com^
-||demondeals.itch.io^
 ||demonesslamia.com^
 ||demoniak-as-bdsm.com^
 ||demonicdivine.ca^
@@ -75724,7 +75748,6 @@
 ||denizliescortcom.xyz^
 ||denizliescortgo.com^
 ||denizliescorthot2.com^
-||denizliescortilanci.com^
 ||denizliescortnews.com^
 ||denizliescorto.com^
 ||denizliescorton.xyz^
@@ -83835,7 +83858,6 @@
 ||ebonypics.org^
 ||ebonyplanet.com^
 ||ebonyplayz.com^
-||ebonyporn.best^
 ||ebonyporn.cfd^
 ||ebonyporn.click^
 ||ebonyporn.club^
@@ -92003,7 +92025,6 @@
 ||essexfire.xyz^
 ||essexmedicals.com^
 ||essexneurodivergentcounselling.com^
-||essexpartnersgroup.com^
 ||essexpc.net^
 ||essexpizzanj.com^
 ||essexreasoning.xyz^
@@ -95541,7 +95562,6 @@
 ||fapelloporn.com^
 ||fapelloxxx.blog^
 ||fapelo.net^
-||fapempire.com^
 ||fapencio.com^
 ||fapendi.com^
 ||faperoni.chat^
@@ -96162,7 +96182,6 @@
 ||fatherdaughterincestpornsex.com^
 ||fatherdaughterpornincestsex.com^
 ||fatherdaughtersex.org^
-||fatheroflove-urdu.com^
 ||fatherrapesdaughter.com^
 ||fatherxxx.com^
 ||fathimatower.com^
@@ -96785,7 +96804,6 @@
 ||fejav.com^
 ||fejzqc.com^
 ||feketeszex.hu^
-||fekivofo.bond^
 ||felchingpics.com^
 ||felesegporno.hu^
 ||felice-intim.com^
@@ -96977,7 +96995,6 @@
 ||femboyaddict.com^
 ||femboyaiporn.com^
 ||femboyasianporn.online^
-||femboybubblebutt.com^
 ||femboycam.com^
 ||femboycams.com^
 ||femboyclips.cc^
@@ -101221,7 +101238,6 @@
 ||flirtplace.nl^
 ||flirtplayground.co.uk^
 ||flirtpobliz.com^
-||flirtpoint18.com^
 ||flirtpolski.com^
 ||flirtportal69.com^
 ||flirtportalen.com^
@@ -101382,7 +101398,6 @@
 ||floressexshopdelivery.com^
 ||floresvalles.in^
 ||floridababes.com^
-||floridabukkake.com^
 ||floridacuckolds.com^
 ||floridaescortmodels.com^
 ||floridapornchat.com^
@@ -105237,7 +105252,6 @@
 ||freesexporn.pro^
 ||freesexporn.top^
 ||freesexporncams.com^
-||freesexpornhd.com^
 ||freesexpornomovies.com^
 ||freesexpornwebcam.com^
 ||freesexroom.com^
@@ -106508,7 +106522,6 @@
 ||fu-cdn.com^
 ||fu-doll.com^
 ||fu-qtoo.com^
-||fu-soken.com^
 ||fu-zoku-affair.online^
 ||fu-zokun.com^
 ||fu5i6.com^
@@ -107921,7 +107934,6 @@
 ||fullxxx.pro^
 ||fullxxx.video^
 ||fullxxxhd.net^
-||fullxxxmovie.com^
 ||fullxxxmovies.me^
 ||fullxxxmovies.net^
 ||fullxxxmovies.org^
@@ -114760,7 +114772,6 @@
 ||geile-sexfilm.nl^
 ||geile-sexgeschichten.com^
 ||geile-sexkontakte.de^
-||geile-sexsuche.com^
 ||geile-shemale.nl^
 ||geile-suchmaschine.com^
 ||geile-telefonsex-oma.de^
@@ -119729,7 +119740,6 @@
 ||granniessex.net^
 ||grannieswantingsex.com^
 ||granny-ai-porn.com^
-||granny-anal.com^
 ||granny-bestporn.com^
 ||granny-bigtits.com^
 ||granny-date.com^
@@ -120364,6 +120374,7 @@
 ||gratissexafspraken.nl^
 ||gratissexbrabant.nl^
 ||gratissexcams.be^
+||gratissexcams.net^
 ||gratissexcams.nl^
 ||gratissexcha24.com^
 ||gratissexchat.be^
@@ -124148,7 +124159,6 @@
 ||hbddt.com^
 ||hbdemao.com^
 ||hbdeshi.com^
-||hbdfnh.com^
 ||hbdkldg.yachts^
 ||hbdrshjx.com^
 ||hbeas.com^
@@ -127353,11 +127363,9 @@
 ||heosex.cam^
 ||heosex.cfd^
 ||heosex.diy^
-||heosex.fit^
 ||heosex.ink^
 ||heosex.live^
 ||heosex.sbs^
-||heosex.video^
 ||heosex.wiki^
 ||heosexhay.bar^
 ||heosexhay.bond^
@@ -129449,7 +129457,6 @@
 ||hnljjdgl.com^
 ||hnljk.com^
 ||hnluby.asia^
-||hnluxian.com^
 ||hnlvheng.com^
 ||hnlyhswkj.com^
 ||hnm765.top^
@@ -132000,6 +132007,7 @@
 ||hotgirlsxxx.net^
 ||hotgirltherapy.com^
 ||hotglamourbabes.com^
+||hotglamworld.com^
 ||hotgo.tv^
 ||hotgold.pt^
 ||hotgold.xxx^
@@ -132327,7 +132335,6 @@
 ||hotmilfporn.buzz^
 ||hotmilfporn.com^
 ||hotmilfporn.help^
-||hotmilfporn.lol^
 ||hotmilfporn.net^
 ||hotmilfporn.site^
 ||hotmilfporn.top^
@@ -132510,6 +132517,7 @@
 ||hotnudesgirls.com^
 ||hotnudespics.com^
 ||hotnudesporn.com^
+||hotnudeteen.com^
 ||hotnudeteenmodels.com^
 ||hotnudeteenpics.com^
 ||hotnudeteenpictures.com^
@@ -136545,7 +136553,6 @@
 ||ichihara-j-mrs.jp^
 ||ichkommegleich.de^
 ||ichmussmalpipi.com^
-||ichunshe.com^
 ||ichwilldichjetzt.com^
 ||ichwillficken.eu^
 ||ichwillficken.info^
@@ -137774,7 +137781,6 @@
 ||imaginevellix.com^
 ||imagostudios.com^
 ||imagoxxx.com^
-||imagxxx.com^
 ||imahaishin.click^
 ||imajbetorijinallogin.com^
 ||imake-porn.com^
@@ -139313,7 +139319,6 @@
 ||indohentai.my.id^
 ||indohentai.xyz^
 ||indoid.bond^
-||indojav.my.id^
 ||indojav.top^
 ||indojavbokep.xyz^
 ||indojavid.com^
@@ -145294,7 +145299,6 @@
 ||javtd.net^
 ||javtded.com^
 ||javteen.cc^
-||javteen.club^
 ||javteen.link^
 ||javteen.net^
 ||javteen.vip^
@@ -150012,7 +150016,6 @@
 ||kadinguzelligi.com^
 ||kadinkolye.com^
 ||kadinlaricinporno.click^
-||kadinlarortami.com^
 ||kadipayu.asia^
 ||kadirahairbeauty.com^
 ||kadirliescortkim.xyz^
@@ -150573,7 +150576,6 @@
 ||kannadasex.world^
 ||kannadasexkathegalu.com^
 ||kannadasexstories.one^
-||kannadasexstories.pro^
 ||kannadasexvideo.shop^
 ||kannadasexy.com^
 ||kannadasexyvideos.com^
@@ -153430,7 +153432,6 @@
 ||kjs167.top^
 ||kjtvlne.boats^
 ||kjuqbeo.cyou^
-||kjweslspecific.bond^
 ||kjx459.sbs^
 ||kjxstda.yachts^
 ||kk-bc.com^
@@ -155099,7 +155100,6 @@
 ||kprju.wiki^
 ||kproduction.eu^
 ||kptgdy.asia^
-||kptzqw.com^
 ||kpwcz.vip^
 ||kpwp.top^
 ||kpxrsf.asia^
@@ -158582,6 +158582,7 @@
 ||leakmyporn.com^
 ||leaknudes.com^
 ||leaknudes.net^
+||leaknudes0.com^
 ||leaknudo.com^
 ||leakomax.com^
 ||leakonly.com^
@@ -160475,7 +160476,6 @@
 ||lianfukeji.com^
 ||liang29.com^
 ||liangcx.com^
-||lianghemeihua.cloud^
 ||lianghemeihua.online^
 ||lianghemeihua.website^
 ||lianglikuai.com^
@@ -164204,6 +164204,7 @@
 ||lobochek.com^
 ||lobodown.com^
 ||lobstergirls.com^
+||lobstertube.casa^
 ||lobstertube.com^
 ||lobstertube.hu^
 ||lobstertube.me^
@@ -170714,6 +170715,7 @@
 ||manynaturism.com^
 ||manyporn.com^
 ||manypornsites.net^
+||manypornvideos.cc^
 ||manypornvideos.com^
 ||manypron.com^
 ||manyrecs.com^
@@ -175388,7 +175390,6 @@
 ||mengluozx.cc^
 ||mengmei.life^
 ||mengmei8.com^
-||mengmeng808.com^
 ||mengonewild.cam^
 ||mengruoyugangjiao.com^
 ||mengtv1920.click^
@@ -175630,7 +175631,6 @@
 ||mersinescortgo.com^
 ||mersinescorthot2.com^
 ||mersinescortkadin.com^
-||mersinescortladys.click^
 ||mersinescortlar.com^
 ||mersinescortlari.com^
 ||mersinescorts.com^
@@ -179476,6 +179476,7 @@
 ||mivvy.app^
 ||miwolbeauty.com^
 ||mix-motion.net^
+||mix-porn.art^
 ||mix-porn.xyz^
 ||mix-pornvideos.com^
 ||mixbalancer.cc^
@@ -181070,7 +181071,6 @@
 ||momporn.video^
 ||momporn.vip^
 ||momporn.xxx^
-||momporn1.com^
 ||momporn24.com^
 ||mompornboy.com^
 ||mompornclub.com^
@@ -183230,7 +183230,6 @@
 ||multicams.info^
 ||multicanalpro.com^
 ||multimedia-lsa.de^
-||multimediagay.com^
 ||multipassporn.com^
 ||multiplayersex.eu^
 ||multipleorgasms.com^
@@ -189696,7 +189695,6 @@
 ||newpornsites.pro^
 ||newpornsites.top^
 ||newpornstarblogs.com^
-||newpornteen.top^
 ||newporntv.me^
 ||newpornvid18.com^
 ||newpornvideo.org^
@@ -192749,7 +192747,6 @@
 ||nsjrfo.asia^
 ||nsk-escort.ru^
 ||nsks.ru^
-||nsksex.one^
 ||nskzg.com^
 ||nsl8.com^
 ||nsladies.de^
@@ -194553,7 +194550,6 @@
 ||nutten-verzeichnis.com^
 ||nutten.at^
 ||nutten.de^
-||nutten.eu^
 ||nutten.jetzt^
 ||nutten18.at^
 ||nuttenficken.net^
@@ -195353,7 +195349,6 @@
 ||ochretouch.com.au^
 ||ochtzey.boats^
 ||ocicwgi.yachts^
-||ociogay.com^
 ||ocjvxf.asia^
 ||ock161.top^
 ||ock857.top^
@@ -197520,7 +197515,6 @@
 ||online-roulette-spielen.info^
 ||online-sex-cam.com^
 ||online-sex-dating.com^
-||online-sex-games-no-credit-card.com^
 ||online-sex-games.org^
 ||online-sex-index.com^
 ||online-sex-shops.activeboard.com^
@@ -202906,7 +202900,6 @@
 ||petankotanko.com^
 ||petaquje.beer^
 ||petardas.com^
-||petardas.xxx^
 ||petardashd.com^
 ||petardashd.com.ve^
 ||petasdas.com^
@@ -206973,6 +206966,7 @@
 ||poopvideos.net^
 ||poorabigupta.com^
 ||poorioj.yachts^
+||poorn.pro^
 ||poorno.cz^
 ||poornstars.net^
 ||pooshit.net^
@@ -210048,7 +210042,6 @@
 ||porngoxxx.com^
 ||porngps.net^
 ||porngpt.cc^
-||porngrab.com^
 ||porngrabbz.com^
 ||porngrace.live^
 ||porngrade.com^
@@ -210132,7 +210125,6 @@
 ||pornhat.cam^
 ||pornhat.casa^
 ||pornhat.click^
-||pornhat.co.uk^
 ||pornhat.com^
 ||pornhat.com.ru^
 ||pornhat.cyou^
@@ -210967,7 +210959,6 @@
 ||pornjitt.net^
 ||pornjizz.cc^
 ||pornjizz18.info^
-||pornjizzs.info^
 ||pornjk.com^
 ||pornjke.com^
 ||pornjob.info^
@@ -216734,6 +216725,7 @@
 ||pornpersonal.com^
 ||pornperspectives.com^
 ||pornperv.com^
+||pornpervert.com^
 ||pornpervs.com^
 ||pornpete.com^
 ||pornpetuum.com^
@@ -218847,6 +218839,7 @@
 ||pornvideoshd.cfd^
 ||pornvideoshelp.com^
 ||pornvideoshint.com^
+||pornvideoshome.cc^
 ||pornvideoshome.xyz^
 ||pornvideoshost.xyz^
 ||pornvideoshub.click^
@@ -219296,6 +219289,7 @@
 ||pornxnow.cyou^
 ||pornxnow.me^
 ||pornxnow18.com^
+||pornxnude.com^
 ||pornxnx.com^
 ||pornxnxx.cc^
 ||pornxnxx.click^
@@ -219625,6 +219619,7 @@
 ||pornzone.one^
 ||pornzone.ru^
 ||pornzone.xyz^
+||pornzone1.com^
 ||pornzoned.com^
 ||pornzonehub.ru^
 ||pornzoo.love^
@@ -223351,7 +223346,6 @@
 ||prostitutkipenzyvip.net^
 ||prostitutkiperm.com^
 ||prostitutkipermi.info^
-||prostitutkipermi.site^
 ||prostitutkipermi.stream^
 ||prostitutkipermi2021.net^
 ||prostitutkipermi365.party^
@@ -244654,7 +244648,6 @@
 ||sexkavkaz.link^
 ||sexkazah.top^
 ||sexkazan.info^
-||sexkazan.love^
 ||sexkazan.one^
 ||sexkbj.com^
 ||sexkbj.tv^
@@ -244833,7 +244826,6 @@
 ||sexkontaktibg.com^
 ||sexkontaktklub.at^
 ||sexkontaktklub.com^
-||sexkontaktmarkt.ch^
 ||sexkontaktmarkt.net^
 ||sexkontaktmarkt.org^
 ||sexkontaktportal.com^
@@ -246932,7 +246924,6 @@
 ||sexpussy.click^
 ||sexpussy.top^
 ||sexpussyfuck.com^
-||sexputa.ru^
 ||sexputanki.com^
 ||sexpux.net^
 ||sexpuzzels.nl^
@@ -249171,7 +249162,6 @@
 ||sextro.co.za^
 ||sextrovert.com^
 ||sextrr.com^
-||sextrung.co.uk^
 ||sextrung.net^
 ||sextrung.online^
 ||sextrunghd.blog^
@@ -251982,7 +251972,6 @@
 ||sexyjenjen.net^
 ||sexyjenna.net^
 ||sexyjenysmith.com^
-||sexyjessica.eu^
 ||sexyjesy.app^
 ||sexyjobs.com^
 ||sexyjobs.nl^
@@ -261800,7 +261789,6 @@
 ||stockingtops.com^
 ||stockingvideos.com^
 ||stockingvideos.cyou^
-||stockpcms.bond^
 ||stockquanta.net^
 ||stockroom.com^
 ||stockroom.tv^
@@ -273797,7 +273785,6 @@
 ||threextube.com^
 ||threexvideo.com^
 ||thresholdcelebrant.com^
-||thrilladultstream.click^
 ||thrilladultstream.pics^
 ||thrilladultzone.cfd^
 ||thrilladultzone.xyz^
@@ -278498,7 +278485,6 @@
 ||transfuckbuddy.com^
 ||transfucked.com^
 ||transfucking.vip^
-||transfuckmeet.com^
 ||transfucks.com^
 ||transgals.com^
 ||transgape.com^
@@ -281056,7 +281042,6 @@
 ||tubster.info^
 ||tubster.mobi^
 ||tubster.net^
-||tubsxxx.com^
 ||tubtictic.com^
 ||tubtirtir.com^
 ||tubugouwu.com.cn^
@@ -290903,7 +290888,6 @@
 ||vsepornotut.ru^
 ||vseprostitutkimagnitogorska.info^
 ||vseprostitutkipenzy.men^
-||vseprostitutkisochi.men^
 ||vsesdelki.od.ua^
 ||vsev-dd.com^
 ||vsevolozhsksm.com^
@@ -295986,7 +295970,6 @@
 ||wonderpornmovies.com^
 ||wonderpornvideos.com^
 ||wondersextoy.com^
-||wongayrimenkul.com^
 ||wongcolawfirm.com^
 ||woningnet.com^
 ||woniukuaixiu.com^
@@ -301814,7 +301797,6 @@
 ||xnxx.wang^
 ||xnxx.watch^
 ||xnxx.wf^
-||xnxx.wiki^
 ||xnxx.works^
 ||xnxx.ws^
 ||xnxx.xxx^
@@ -302416,8 +302398,6 @@
 ||xnxxxxxarab.lat^
 ||xnxxxxxarab.motorcycles^
 ||xnxxxxxarab.website^
-||xnxxxxxarab.wiki^
-||xnxxxxxarab.xyz^
 ||xnxxxxxxarab.beauty^
 ||xnxxxxxxarab.beer^
 ||xnxxxxxxarab.casa^
@@ -302638,7 +302618,6 @@
 ||xphoto.name^
 ||xphotos.biz^
 ||xphotosx.pages.dev^
-||xpicfind.com^
 ||xpickup.com^
 ||xpics.cc^
 ||xpics.im^
@@ -303031,7 +303010,6 @@
 ||xrtati.asia^
 ||xrtphos.boats^
 ||xrubicon.top^
-||xrujytw.yachts^
 ||xrule34.com^
 ||xruniversity.com^
 ||xruporn.com^
@@ -304102,7 +304080,6 @@
 ||xvideoscoroasgostosas.com.br^
 ||xvideosdaily.com^
 ||xvideosdesexo.net^
-||xvideosdesi.info^
 ||xvideosdesi.online^
 ||xvideosdeutsch.net^
 ||xvideosdl.com^
@@ -306297,6 +306274,7 @@
 ||xxxdesimovies.net^
 ||xxxdesiporn.com^
 ||xxxdesiporn.net^
+||xxxdesisex.net^
 ||xxxdesisex.pro^
 ||xxxdesisexvideos.com^
 ||xxxdesitube.com^
@@ -312723,7 +312701,6 @@
 ||yueboexpo.com^
 ||yuechengtuliao.com^
 ||yueday.com^
-||yueduyou.com.cn^
 ||yuedycang.com^
 ||yuefuyuezi.com^
 ||yueguangtv.cn^
@@ -315546,7 +315523,6 @@
 ||zyyoupin.com^
 ||zyypchq.cc^
 ||zyyxy.com^
-||zyzjr.com^
 ||zz017.com^
 ||zz028.com^
 ||zz045.com^
