@@ -1,7 +1,7 @@
 ! Title: Point Action Allowlist: referral
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/whitelist-referral-onlydomains.txt
-! Synced: 2026-12-26 17:48 UTC
-! Entries: 1334
+! Synced: 2026-12-27 06:20 UTC
+! Entries: 1344
 !
 @@||1-aclk.net^
 @@||1aurl.io^
@@ -339,6 +339,7 @@
 @@||ck.hdm3.in^
 @@||cl.adosiz.net^
 @@||cl.exct.net^
+@@||cl.rakuten-bank.co.jp^
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
@@ -422,6 +423,7 @@
 @@||clicks.asia-news.birkenstock.com^
 @@||clicks.aweber.com^
 @@||clicks.e-charleskeith.com^
+@@||clicks.emails.n26.com^
 @@||clicks.mail.flixbus.com^
 @@||clicks.pipaffiliates.com^
 @@||clicks.trx-hub.com^
@@ -542,6 +544,7 @@
 @@||evyy.net^
 @@||ew3.io^
 @@||fcd.autoads.asia^
+@@||fes.rakuten-bank.co.jp^
 @@||fff.com.vn^
 @@||findschools.ca^
 @@||fr135.net^
@@ -652,6 +655,7 @@
 @@||legalservices.help^
 @@||link.dana.id^
 @@||link.digitaladvisor.dk^
+@@||link.emails.povo.jp^
 @@||link.freshmail.mx^
 @@||link.mail.dazn.com^
 @@||link.mobupps.com^
@@ -912,11 +916,13 @@
 @@||qksrv.net^
 @@||r.akipam.com^
 @@||r.audible.de^
+@@||r.email.myghs.com^
 @@||r.jakuli.com^
 @@||r.lafamo.com^
 @@||r.linksprf.com^
 @@||r.niwepa.com^
 @@||r.powuta.com^
+@@||r.rakuten.co.jp^
 @@||r.srvtrck.com^
 @@||r20.rs6.net^
 @@||rads.stackoverflow.com^
@@ -1049,6 +1055,7 @@
 @@||smart.link^
 @@||smartclkdms.com^
 @@||smartmailboost.com^
+@@||smp.ne.jp^
 @@||smrtlnk.com^
 @@||solution.weborama.fr^
 @@||sp-trk.com^
@@ -1079,6 +1086,7 @@
 @@||static-mobile.cleverpush.com^
 @@||static.cleverpush.com^
 @@||stendia.co.uk^
+@@||stn.mb.softbank.jp^
 @@||stvkr.com^
 @@||suite1-cf.emarsys.net^
 @@||suite1.emarsys.net^
@@ -1311,10 +1319,12 @@
 @@||uinterbox.com^
 @@||uintertool.com^
 @@||ulink.adjust.com^
+@@||ums.jejuair.net^
 @@||unilever.demdex.net^
 @@||unilever2.demdex.net^
 @@||unilever3.demdex.net^
 @@||uns.apsis.one^
+@@||url8792.mail.anthropic.com^
 @@||us-serve.nrich.ai^
 @@||userlinx.com^
 @@||usrlnx.com^
