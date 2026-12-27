@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: urlhaus
 ! Source: https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh.txt
-! Synced: 2026-12-26 17:42 UTC
-! Entries: 3046 (removed 0 allow-listed)
+! Synced: 2026-12-27 05:51 UTC
+! Entries: 3055 (removed 0 allow-listed)
 !
 ||0.guoguo.one^
 ||0089.mywbe3.com^
@@ -11,6 +11,7 @@
 ||0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com^
 ||0utpusetup.tos-cn-shanghai.volces.com^
 ||0water.tattoo^
+||106b.com^
 ||10xmac.com^
 ||11111111111111111111111111111111.solosquad.cfd^
 ||1117kkllj.oss-cn-hongkong.aliyuncs.com^
@@ -151,6 +152,7 @@
 ||acc.jiangsujiaxue.com^
 ||acc.munber.life^
 ||accessdocu.b-cdn.net^
+||accesstelematics.com^
 ||acd.munber.life^
 ||acelandscapingllc.screenconnect.com^
 ||aceovercomers.screenconnect.com^
@@ -394,6 +396,7 @@
 ||blessdayservices.org^
 ||blinuxshell.ir^
 ||blodantears.com^
+||blog.tibetanmonasteries.com^
 ||blogs.sokun.jp^
 ||blood-soft.com^
 ||bloodcheat.com^
@@ -486,9 +489,9 @@
 ||cat.xiaoshabi.nl^
 ||catbaparadisehotel.com.vn^
 ||caterprosoftware.com^
+||cb22c330.m3smtp.online^
 ||cc.calis.exchange^
 ||ccgclient.pages.dev^
-||ccn.fdstat.vip^
 ||ccu.to^
 ||ccuffn.icu^
 ||cda.fixiow.icu^
@@ -531,7 +534,6 @@
 ||cedaranchor7784.vercel.app^
 ||celebratingseniors.net^
 ||centeroxx.duckdns.org^
-||ceramicasaosebastiao.com.br^
 ||cf-webapi.cfd^
 ||cf.factoryshop.space^
 ||cfs10.blog.daum.net^
@@ -703,10 +705,12 @@
 ||dd4c2c-12bc35233b71.reunionstream.cc^
 ||deagroup-ks.com^
 ||deathboundcraft.com^
+||deathtools.space^
 ||deep77.tattoo^
 ||deffnelreports.bramblequarz.ru^
 ||definiacapital.com^
 ||dek.rzdio.icu^
+||del.sou.pp.ua^
 ||dellabetgiris.live^
 ||delp-heizungsbau.de^
 ||delphiaonline.top^
@@ -743,6 +747,7 @@
 ||distnode.biz^
 ||divinex.to^
 ||dklak.cam^
+||dl.1003b.56a.com^
 ||dl.2345.com^
 ||dl.atlas101.us.kg^
 ||dl.bloodfoga.xyz^
@@ -836,7 +841,6 @@
 ||download.tg1101.com^
 ||download.vertex-software.digital^
 ||download.youlovemybiba.com^
-||download2.huduntech.com^
 ||downloader.exeexe.workers.dev^
 ||downloads.go-xlr.com^
 ||downloads.goxlr.studio^
@@ -915,6 +919,7 @@
 ||efhiwogvjd.com^
 ||efn.lol^
 ||ei3z1n2ca2kc.s3.ap-south-1.amazonaws.com^
+||eidows.com^
 ||einzigartigfrei.de^
 ||ela-bo.com^
 ||elderly-turquoise-hare.myfilebase.com^
@@ -1121,7 +1126,6 @@
 ||geminiastrosite.pages.dev^
 ||genovaorobotic.com^
 ||geoxsecurity.ro^
-||gestroom.it^
 ||get-auvorax.cyou^
 ||get.activation-tunel.xyz^
 ||get.activiated.win^
@@ -1177,6 +1181,7 @@
 ||goxlr.store^
 ||goxlr.studio^
 ||gqs7ohgm09537kv.s3.ap-south-1.amazonaws.com^
+||great-quoll-335.github.io^
 ||greatwhite.me^
 ||green-breeze-ca3a.fortunespromailsd.workers.dev^
 ||greenf.alexion.rs^
@@ -1228,6 +1233,7 @@
 ||hellabooters.serveminecraft.net^
 ||help.windows64.men^
 ||hermosa-pizza-lyon.com^
+||hewadexchange.com^
 ||heybich.duckdns.org^
 ||hfm-qnyxrf78xc1i0k.cfd^
 ||hgftuhfugefrkypkpadj.supabase.co^
@@ -1342,7 +1348,6 @@
 ||install.protected.net^
 ||installs78.tools^
 ||instapaybd.top^
-||intelli-sys.co.zw^
 ||intelligradeeducation.vicentecisnerospub.com^
 ||internetlouisiana.com^
 ||internetmissouri.com^
@@ -1419,6 +1424,7 @@
 ||kimyen.net^
 ||kingheavytransport.hu^
 ||kipmwh3pdc.ufs.sh^
+||kis.marketing^
 ||kishuu.pages.dev^
 ||kit.gerhodd.com^
 ||kits.frog.tw^
@@ -1592,7 +1598,6 @@
 ||mailto-carmen-connected-paying.trycloudflare.com^
 ||makemewin.club^
 ||maltavps.online^
-||malupieng.com.br^
 ||manmenduster.online^
 ||maple30.com^
 ||maplezenith.live^
@@ -1736,6 +1741,7 @@
 ||mystcore-client.com^
 ||mysura.it^
 ||mytenders-confirmation.com^
+||mytestserver.server.evorxa.net^
 ||myvcart.com^
 ||n.uguu.se^
 ||n.vs108.com^
@@ -1774,6 +1780,7 @@
 ||nexguard.pro^
 ||nexorafoundry.com^
 ||nextgebmparivahan-m8.net^
+||nextgen-mparivahan.pages.dev^
 ||nextgenmparivahan.online^
 ||nextgenmparivahan.qpon^
 ||nextgenmparivahan26.duckdns.org^
@@ -1857,7 +1864,6 @@
 ||officialverification.help^
 ||ohhhhhmoney.com^
 ||ohwcadvisor.com^
-||oj44472.com^
 ||ojang.pe.kr^
 ||ok3.hypstock.info^
 ||okieprint.screenconnect.com^
@@ -2153,6 +2159,7 @@
 ||raveparty.tv^
 ||ray-id-v3.com^
 ||razao.pt^
+||rbx-executor.com^
 ||rbxaim.cc^
 ||rbxaimbot.com^
 ||rbxcrosshair.pro^
@@ -2201,6 +2208,7 @@
 ||relay.rolmasrong.online^
 ||release-activation.cc^
 ||release-activation.sbs^
+||reliancedigital.amanatgold.work^
 ||remote-helpdesk.com^
 ||remote.apcsolutions.tech^
 ||remotion-motion-pro.surge.sh^
@@ -2290,6 +2298,7 @@
 ||s1w21.comen.store^
 ||s2.jkhfsadlkjk.rodeo^
 ||s3.jkhfsadlkjk.rodeo^
+||s3proxy-alp.cdn-zlib.sk^
 ||s4.ncreuh.icu^
 ||s53.eu^
 ||s6k.hypstock.info^
@@ -2379,6 +2388,7 @@
 ||sgwv.jp^
 ||sh-mylike.com^
 ||shadcn-tokens-ui.surge.sh^
+||shaderbx.com^
 ||shaders-download.top^
 ||shaderzne.b-cdn.net^
 ||shaderzone.org^
@@ -2512,11 +2522,9 @@
 ||st.fsyehm.top^
 ||stack.activation-tunel.xyz^
 ||stack.gerhodd.com^
-||stackmasteraliza.github.io^
 ||stacysublett.com^
 ||stanarcservice.com^
 ||star.zcnet.net^
-||starcountry.net^
 ||start.gerhodd.com^
 ||start79.gerhodd.com^
 ||stat.bestcompliance.net^
@@ -2527,6 +2535,7 @@
 ||static.tnkjmec.com^
 ||static.topxgun.com^
 ||static.youdm.cn^
+||static.zongheng.com^
 ||statist.site^
 ||status.calis.exchange^
 ||status.calis.host^
@@ -2634,6 +2643,7 @@
 ||termoglas.ba^
 ||test-setting.online^
 ||test.lbcdelivery.com^
+||test.peperoncinochepassione.it^
 ||test.testcoming.xyz^
 ||test4-api.titannet.io^
 ||tetris-supdate.xyz^
@@ -2947,7 +2957,6 @@
 ||wios.tron3.vip^
 ||wiow2.hypstock.info^
 ||wiow3.hypstock.info^
-||wittenhorst.eu^
 ||wllliams.icu^
 ||wm3rti-cloud.github.io^
 ||wocgranted.screenconnect.com^
