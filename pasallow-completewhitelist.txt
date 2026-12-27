@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-26 17:51 UTC
-! Entries: 7838
+! Generated: 2026-12-27 06:37 UTC
+! Entries: 7848
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -1435,6 +1435,7 @@
 @@||ck.hdm3.in^
 @@||cl.adosiz.net^
 @@||cl.exct.net^
+@@||cl.rakuten-bank.co.jp^
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
@@ -1543,6 +1544,7 @@
 @@||clicks.cameo.com^
 @@||clicks.cameo.com.cdn.cloudflare.net^
 @@||clicks.e-charleskeith.com^
+@@||clicks.emails.n26.com^
 @@||clicks.eventbrite.com^
 @@||clicks.mail.flixbus.com^
 @@||clicks.mozilla.org^
@@ -3119,6 +3121,7 @@
 @@||feeds.dshield.org^
 @@||fennec-catalog-cdn.prod.mozaws.net^
 @@||feodotracker.abuse.ch^
+@@||fes.rakuten-bank.co.jp^
 @@||fff.com.vn^
 @@||fi.omv.es^
 @@||fi.symcb.com^
@@ -4050,6 +4053,7 @@
 @@||link.digitaladvisor.dk^
 @@||link.email.getthefuturist.com^
 @@||link.email.stackcommerce.com^
+@@||link.emails.povo.jp^
 @@||link.fndrsp.net^
 @@||link.freshmail.mx^
 @@||link.info.email.aa.com^
@@ -5840,11 +5844,13 @@
 @@||r.audible.de^
 @@||r.bing.com^
 @@||r.edtd.eset.com^
+@@||r.email.myghs.com^
 @@||r.jakuli.com^
 @@||r.lafamo.com^
 @@||r.linksprf.com^
 @@||r.niwepa.com^
 @@||r.powuta.com^
+@@||r.rakuten.co.jp^
 @@||r.search.yahoo.com^
 @@||r.srvtrck.com^
 @@||r.us-east-1.awstrack.me^
@@ -6259,6 +6265,7 @@
 @@||smdpp.test.rsp.sysmocom.de^
 @@||smile.world^
 @@||smokefree.gov^
+@@||smp.ne.jp^
 @@||smpl.eng.t-mobile.com^
 @@||smpl.mms.msg.eng.t-mobile.com^
 @@||smrtlnk.com^
@@ -6376,6 +6383,7 @@
 @@||steamloopback.host^
 @@||stendia.co.uk^
 @@||steppingstonesnorthwales.co.uk^
+@@||stn.mb.softbank.jp^
 @@||stop-nasilju.com^
 @@||stopitnow.org^
 @@||storage.signal.org^
@@ -6942,6 +6950,7 @@
 @@||umniah.com^
 @@||umob.jp^
 @@||umobile.jp^
+@@||ums.jejuair.net^
 @@||unc.az1.qualtrics.com^
 @@||unchecky.com^
 @@||unico.tim.it^
@@ -6989,6 +6998,7 @@
 @@||uqmobile.jp^
 @@||url296.jerseymikes.com^
 @@||url3025.hello.klarna.com^
+@@||url8792.mail.anthropic.com^
 @@||urlhaus.abuse.ch^
 @@||us-east-1.awstrack.me^
 @@||us-ne-courier-4.push-apple.com.akadns.net^
