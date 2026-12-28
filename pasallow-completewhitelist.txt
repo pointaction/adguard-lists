@@ -1,8 +1,8 @@
 ! Title: Point Action Complete Whitelist
 ! Description: Curated combined feed. All credit to each source's maintainer.
 ! Homepage: https://github.com/pointaction/adguard-lists
-! Generated: 2026-12-27 18:15 UTC
-! Entries: 7846
+! Generated: 2026-12-28 23:01 UTC
+! Entries: 7812
 !
 ! Combined from:
 !   - badblock: https://badblock.celenity.dev/abp/whitelist.txt
@@ -477,7 +477,6 @@
 @@||adservice.google.co.in^
 @@||adservice.google.co.jp^
 @@||adservice.google.co.kr^
-@@||adservice.google.co.th^
 @@||adservice.google.co.uk^
 @@||adservice.google.co.za^
 @@||adservice.google.com^
@@ -755,7 +754,6 @@
 @@||app1-h2.central.arubanetworks.com^
 @@||app1.central.arubanetworks.com^
 @@||app1a.gateway.portal.outreach.io^
-@@||app1c.gateway.portal.outreach.io^
 @@||app1c.outreach.io^
 @@||app1e.gateway.portal.outreach.io^
 @@||app1e.outreach.io^
@@ -1439,6 +1437,7 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
+@@||cl.s13.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
 @@||cl.s6.exct.net^
@@ -2821,7 +2820,6 @@
 @@||ee-ocsp.omniroot.com^
 @@||ee-wifi.ee.co.uk^
 @@||ejbca.halcom.local^
-@@||ek8.voyage-prive.com^
 @@||ekn.com^
 @@||eldap.northropgrumman.com^
 @@||elderabuse.org.uk^
@@ -3686,7 +3684,6 @@
 @@||imovil.entelpcs.cl^
 @@||imovil.virginmobile.cl^
 @@||imp.i104546.net^
-@@||imp.i154272.net^
 @@||imp.i254217.net^
 @@||imp.i305175.net^
 @@||imp.i326929.net^
@@ -4163,7 +4160,6 @@
 @@||lufthansa-flynet.com^
 @@||lyca.mmsmvno.com^
 @@||lyonsdavidson.co.uk^
-@@||m-3b5ue.custobar.com^
 @@||m-6pyms.custobar.com^
 @@||m-7uz3v.custobar.com^
 @@||m-ax.custobar.com^
@@ -4171,25 +4167,19 @@
 @@||m-c5a3m.custobar.com^
 @@||m-dsrbu.custobar.com^
 @@||m-fi32s.custobar.com^
-@@||m-gs5w6.custobar.com^
 @@||m-gzmk5.custobar.com^
+@@||m-hbr.custobar.com^
 @@||m-hju7x.custobar.com^
 @@||m-jzt.custobar.com^
 @@||m-kpz.custobar.com^
-@@||m-l2cgv.custobar.com^
 @@||m-lka.custobar.com^
 @@||m-mmasd.custobar.com^
 @@||m-oszhr.custobar.com^
-@@||m-s6iau.custobar.com^
 @@||m-sdcm5.custobar.com^
 @@||m-sgd5h.custobar.com^
-@@||m-she3s.custobar.com^
-@@||m-so.custobar.com^
 @@||m-szy.custobar.com^
-@@||m-tfe.custobar.com^
 @@||m-tmsif.custobar.com^
 @@||m-vq63s.custobar.com^
-@@||m-zwhsc.custobar.com^
 @@||m.dq.com^
 @@||m.esa.eset.com^
 @@||m.exactag.com^
@@ -4406,10 +4396,7 @@
 @@||missingkids.com^
 @@||mitmdetection.services.mozilla.com^
 @@||mjt.lu^
-@@||mkto-ab010164.com^
-@@||mkto-ab020242.com^
 @@||mkto-ab040081.com^
-@@||mkto-ab060134.com^
 @@||mkto-ab060144.com^
 @@||mkto-ab090179.com^
 @@||mkto-ab100192.com^
@@ -4418,8 +4405,6 @@
 @@||mkto-ab130188.com^
 @@||mkto-ab150073.com^
 @@||mkto-ab180024.com^
-@@||mkto-ab230114.com^
-@@||mkto-ab240112.com^
 @@||mkto-ab250115.com^
 @@||mkto-ab250167.com^
 @@||mkto-ab390033.com^
@@ -4430,19 +4415,14 @@
 @@||mkto-ab430187.com^
 @@||mkto-ab440026.com^
 @@||mkto-ab440036.com^
-@@||mkto-ab450015.com^
 @@||mkto-ab460165.com^
 @@||mkto-ab550184.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
 @@||mkto-ab570128.com^
 @@||mkto-ab580004.com^
-@@||mkto-ab630042.com^
-@@||mkto-ab680085.com^
-@@||mkto-ab690132.com^
 @@||mkto-cs0007.com^
 @@||mkto-d0071.com^
-@@||mkto-h0163.com^
 @@||mkto-lon020062.com^
 @@||mkto-lon020336.com^
 @@||mkto-lon030249.com^
@@ -4450,7 +4430,6 @@
 @@||mkto-lon040102.com^
 @@||mkto-lon050143.com^
 @@||mkto-lon060131.com^
-@@||mkto-lon060213.com^
 @@||mkto-lon070075.com^
 @@||mkto-lon080059.com^
 @@||mkto-lon090040.com^
@@ -4459,14 +4438,11 @@
 @@||mkto-mlm10030005.com^
 @@||mkto-mlm10040018.com^
 @@||mkto-mlm20020026.com^
-@@||mkto-nld1010057.com^
 @@||mkto-nld1020084.com^
-@@||mkto-nld1020138.com^
 @@||mkto-nld1020182.com^
 @@||mkto-nld1020221.com^
 @@||mkto-nld1030007.com^
 @@||mkto-nld1050103.com^
-@@||mkto-nld1050130.com^
 @@||mkto-nld1050162.com^
 @@||mkto-sj010104.com^
 @@||mkto-sj010128.com^
@@ -4479,20 +4455,14 @@
 @@||mkto-sj130243.com^
 @@||mkto-sj170174.com^
 @@||mkto-sj180011.com^
-@@||mkto-sj200201.com^
 @@||mkto-sj210057.com^
 @@||mkto-sj210111.com^
 @@||mkto-sj210170.com^
 @@||mkto-sj240021.com^
 @@||mkto-sj270080.com^
 @@||mkto-sj290040.com^
-@@||mkto-sj290167.com^
 @@||mkto-sj310061.com^
 @@||mkto-sj320080.com^
-@@||mkto-sj330006.com^
-@@||mkto-sj380103.com^
-@@||mkto-sjg0030.com^
-@@||mkto-sjh0178.com^
 @@||mkto-sji0183.com^
 @@||mkto-sjo0288.com^
 @@||mkto-sn020063.com^
@@ -5996,7 +5966,6 @@
 @@||revol.us^
 @@||rewardtk.com^
 @@||rhel.pool.ntp.org^
-@@||ri-cdn.exponea.com^
 @@||rides.sng.link^
 @@||rightsofwomen.org.uk^
 @@||rinawireless.com^
@@ -6017,7 +5986,6 @@
 @@||routerfeedback.asus.com^
 @@||routerlogin.com^
 @@||routerlogin.net^
-@@||rozetka-cdn.exponea.com^
 @@||rpm.librewolf.net^
 @@||rpmfusion.org^
 @@||rsc.att.com^
@@ -6299,6 +6267,11 @@
 @@||sp.telus.com^
 @@||spectrum.s3.amazonaws.com^
 @@||speedport.ip^
+@@||spf0.exacttarget.com^
+@@||spf1.exacttarget.com^
+@@||spf2.exacttarget.com^
+@@||spf3.exacttarget.com^
+@@||spf4.exacttarget.com^
 @@||spgo.io^
 @@||sphone.pelephone.net.il^
 @@||spinbox.telia.se^
@@ -6424,7 +6397,6 @@
 @@||suite22.emarsys.net^
 @@||suite24.emarsys.net^
 @@||suite25.emarsys.net^
-@@||suite26.emarsys.net^
 @@||suite27.emarsys.net^
 @@||suite29.emarsys.net^
 @@||suite3-cf.emarsys.net^
@@ -6435,7 +6407,6 @@
 @@||suite31-cf.emarsys.net^
 @@||suite33.emarsys.net^
 @@||suite34.emarsys.net^
-@@||suite38-cf.emarsys.net^
 @@||suite38.emarsys.net^
 @@||suite40-cf.emarsys.net^
 @@||suite40.emarsys.net^
@@ -6447,7 +6418,6 @@
 @@||suite5.emarsys.net^
 @@||suite50.emarsys.net^
 @@||suite51.emarsys.net^
-@@||suite52-cf.emarsys.net^
 @@||suite52.emarsys.net^
 @@||suite54-cf.emarsys.net^
 @@||suite54.emarsys.net^
@@ -6462,7 +6432,6 @@
 @@||suite60.emarsys.net^
 @@||suite63.emarsys.net^
 @@||suite67-cf.emarsys.net^
-@@||suite7-cf.emarsys.net^
 @@||suite7.emarsys.net^
 @@||suite8.emarsys.net^
 @@||suite9.emarsys.net^
@@ -6952,9 +6921,6 @@
 @@||unc.az1.qualtrics.com^
 @@||unchecky.com^
 @@||unico.tim.it^
-@@||unilever.demdex.net^
-@@||unilever2.demdex.net^
-@@||unilever3.demdex.net^
 @@||union.mms.com^
 @@||unionwireless.com^
 @@||unisasurveys.qualtrics.com^
