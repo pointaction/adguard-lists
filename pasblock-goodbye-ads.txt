@@ -1,7 +1,7 @@
 ! Title: Point Action Blocklist: goodbye-ads
 ! Source: https://cdn.jsdelivr.net/gh/jerryn70/GoodbyeAds@master/Formats/GoodbyeAds-AdBlock-Filter.txt
-! Synced: 2026-12-30 06:37 UTC
-! Entries: 277470 (removed 273 allow-listed)
+! Synced: 2026-12-31 06:31 UTC
+! Entries: 277469 (removed 274 allow-listed)
 !
 ||0--skitch--0.tt.omtrdc.net^
 ||0-0-0-birkart-clws-ifs-globalmn.net.daraz.com^
@@ -49904,7 +49904,6 @@
 ||adservice.google.co.ma^
 ||adservice.google.co.mz^
 ||adservice.google.co.nz^
-||adservice.google.co.th^
 ||adservice.google.co.tz^
 ||adservice.google.co.ug^
 ||adservice.google.co.uz^
