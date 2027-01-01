@@ -1,7 +1,7 @@
 ! Title: Point Action Allowlist: referral
 ! Source: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/whitelist-referral-onlydomains.txt
-! Synced: 2026-12-30 19:50 UTC
-! Entries: 1317
+! Synced: 2027-01-01 07:29 UTC
+! Entries: 1319
 !
 @@||1-aclk.net^
 @@||1aurl.io^
@@ -158,6 +158,7 @@
 @@||adservice.google.no^
 @@||adservice.google.pl^
 @@||adservice.google.ro^
+@@||adservice.google.rs^
 @@||adservice.google.ru^
 @@||adservice.google.se^
 @@||adservice.google.sk^
@@ -259,7 +260,6 @@
 @@||attorneyandlegal.com^
 @@||attribution.uk.customer360.co^
 @@||audience-api.wts-okube.com^
-@@||aumtrack.com^
 @@||auth-analytics.com^
 @@||auth-analytix.com^
 @@||auto-swiat.pl^
@@ -344,6 +344,7 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
+@@||cl.s13.exct.net^
 @@||cl.s4.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
@@ -399,6 +400,7 @@
 @@||click.mfilter.net^
 @@||click.mlsend.com^
 @@||click.myctm.canadiantire.ca^
+@@||click.mz.simba.taobao.com^
 @@||click.o.delta.com^
 @@||click.pstmrk.it^
 @@||click.redbrain.com^
@@ -517,7 +519,6 @@
 @@||edge-east-v2.customer.io^
 @@||edge-east.customer.io^
 @@||edge-eu.customer.io^
-@@||els-cdn.exponea.com^
 @@||email-link.adtidy.info^
 @@||email-link.adtidy.org^
 @@||email-tracking.infobip.com^
@@ -611,7 +612,7 @@
 @@||iaurl.io^
 @@||iljmp.com^
 @@||imh.s2.qa1.exacttarget.com^
-@@||imp.i104546.net^
+@@||imp.i154272.net^
 @@||imp.i215020.net^
 @@||imp.i254217.net^
 @@||imp.i305175.net^
@@ -708,11 +709,13 @@
 @@||m-s6iau.custobar.com^
 @@||m-sdcm5.custobar.com^
 @@||m-sgd5h.custobar.com^
+@@||m-so.custobar.com^
 @@||m-szy.custobar.com^
 @@||m-tfe.custobar.com^
 @@||m-tmsif.custobar.com^
 @@||m-tp3tv.custobar.com^
 @@||m-vq63s.custobar.com^
+@@||m-zwhsc.custobar.com^
 @@||m.dq.com^
 @@||m.exactag.com^
 @@||m.icares.app^
@@ -751,7 +754,6 @@
 @@||mkto-ab430187.com^
 @@||mkto-ab440026.com^
 @@||mkto-ab460165.com^
-@@||mkto-ab530057.com^
 @@||mkto-ab550184.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
@@ -799,7 +801,6 @@
 @@||mkto-sj320080.com^
 @@||mkto-sjh0084.com^
 @@||mkto-sji0183.com^
-@@||mkto-sjo0288.com^
 @@||mkto-sn020063.com^
 @@||mkto-sn040166.com^
 @@||mkto-test.com^
@@ -1018,7 +1019,6 @@
 @@||sites.hscoscdn-ap1.net^
 @@||sites.hscoscdn-eu1.net^
 @@||sites.hscoscdn-na2.net^
-@@||sites.hscoscdn-na3.net^
 @@||sites.hscoscdn00.net^
 @@||sites.hscoscdn10.net^
 @@||sites.hscoscdn20.net^
@@ -1103,6 +1103,7 @@
 @@||suite5.emarsys.net^
 @@||suite50.emarsys.net^
 @@||suite51.emarsys.net^
+@@||suite52-cf.emarsys.net^
 @@||suite52.emarsys.net^
 @@||suite54-cf.emarsys.net^
 @@||suite54.emarsys.net^
@@ -1296,6 +1297,7 @@
 @@||uintertool.com^
 @@||ulink.adjust.com^
 @@||ums.jejuair.net^
+@@||unilever.demdex.net^
 @@||uns.apsis.one^
 @@||url8792.mail.anthropic.com^
 @@||us-serve.nrich.ai^
